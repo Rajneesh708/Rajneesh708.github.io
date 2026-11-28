@@ -84,3 +84,25 @@ const MECULS_API_BASE = "https://meculs-payment.vercel.app";
    Keep false until Razorpay has enabled the currencies AND the server
    env var ENABLED_CURRENCIES lists them. false = visitors see INR only. */
 const MECULS_MULTI_CURRENCY = true;
+
+/* ─────────────────────────────────────────────────────────────
+   Wake-up call for the spam-check server (added 29 Nov 2026)
+   The spam check (/api/verify-turnstile on Vercel) goes to sleep when
+   nobody has used it for a while, and the first visitor then waited
+   7-20 seconds. Forms call mecWarmServer() as soon as the visitor starts
+   (page open, or Subscribe window open) so the server is awake by the
+   time they press Submit. It sends NO personal data: an empty message
+   that the server answers instantly. Safe to call many times.
+   ───────────────────────────────────────────────────────────── */
+var mecWarmDone = false;
+function mecWarmServer() {
+  if (mecWarmDone) return;
+  mecWarmDone = true;
+  try {
+    fetch(MECULS_API_BASE + "/api/verify-turnstile", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: "{}"
+    }).catch(function () { /* nothing to do - the real submit will retry */ });
+  } catch (e) { /* ignore */ }
+}

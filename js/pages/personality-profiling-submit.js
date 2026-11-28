@@ -17,6 +17,9 @@
   /* Create Supabase client */
   const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
+  /* Wake the spam-check server now, while the visitor fills the form */
+  if (typeof mecWarmServer === "function") mecWarmServer();
+
   const form = document.getElementById("ppForm");
   const submitBtn = document.getElementById("ppSubmit");
   const errorEl = document.getElementById("ppError");

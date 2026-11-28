@@ -23,6 +23,9 @@
   /* Create Supabase client (URL + anon key come from config.js) */
   var sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
+  /* Wake the spam-check server now, while the visitor fills the form */
+  if (typeof mecWarmServer === 'function') mecWarmServer();
+
   var form      = document.getElementById('bookingForm');
   var success   = document.getElementById('bookingSuccess');
   var submitBtn = document.getElementById('bookingSubmit');

@@ -190,7 +190,11 @@
     }
 
     if (subscribeBtn) {
-      subscribeBtn.addEventListener('click', renderSubscribeTurnstile);
+      subscribeBtn.addEventListener('click', function () {
+        /* Wake the spam-check server while the visitor types their details */
+        if (typeof mecWarmServer === 'function') mecWarmServer();
+        renderSubscribeTurnstile();
+      });
     }
 
     if (subscribeForm) {
