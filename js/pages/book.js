@@ -35,7 +35,7 @@
       body += "\nPlease send me a fresh link to book.\n\nThanks.";
 
       cta.textContent = "Email Rajneesh";
-      cta.href = "mailto:Jain.Rajneesh@meculs.com"
+      cta.href = "mailto:connect@meculs.com"
                + "?subject=" + encodeURIComponent(subject)
                + "&body="    + encodeURIComponent(body);
       cta.style.display = "inline-flex";

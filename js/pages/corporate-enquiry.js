@@ -103,7 +103,7 @@
         console.error('Turnstile verification failed:', verifyErr);
         if (errorEl) {
           errorEl.textContent = 'Security check failed. Please refresh the page and try again, ' +
-                                'or write directly to Jain.Rajneesh@meculs.com.';
+                                'or write directly to connect@meculs.com.';
           errorEl.classList.add('is-visible');
         }
         submitBtn.disabled = false;
@@ -146,7 +146,7 @@
         console.error('Corporate enquiry submission failed:', err);
         if (errorEl) {
           errorEl.textContent = 'Something went wrong sending your enquiry. Please try again, ' +
-                                'or write directly to Jain.Rajneesh@meculs.com.';
+                                'or write directly to connect@meculs.com.';
           errorEl.classList.add('is-visible');
         }
         submitBtn.disabled = false;

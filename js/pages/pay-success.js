@@ -78,7 +78,7 @@
                + (orderId   ? ("Order ID: "   + orderId   + "\n") : "")
                + "\nPlease send me the right next link.\n\nThanks.";
     ctaEl.textContent   = "Email Rajneesh";
-    ctaEl.href          = "mailto:Jain.Rajneesh@meculs.com"
+    ctaEl.href          = "mailto:connect@meculs.com"
                         + "?subject=" + encodeURIComponent(subject)
                         + "&body="    + encodeURIComponent(body);
     ctaEl.style.display = "inline-block";

@@ -153,7 +153,7 @@
           if (res.error) {
             console.error('Supabase error:', res.error);
             setStatus(
-              'Something went wrong. Please try again or email Jain.Rajneesh@meculs.com directly.',
+              'Something went wrong. Please try again or email connect@meculs.com directly.',
               'error'
             );
             btnEl.disabled = false;
@@ -189,7 +189,7 @@
           doInsert(client);
         };
         s2.onerror = function () {
-          setStatus('Configuration error. Please contact Jain.Rajneesh@meculs.com.', 'error');
+          setStatus('Configuration error. Please contact connect@meculs.com.', 'error');
           btnEl.disabled = false;
           btnEl.textContent = 'Submit Enquiry';
         };

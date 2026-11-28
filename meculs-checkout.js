@@ -65,7 +65,7 @@
        and points them to a human if something is wrong. */
     alert(
       (message || "Payment could not be started.") +
-      "\n\nIf this keeps happening, please email Jain.Rajneesh@meculs.com " +
+      "\n\nIf this keeps happening, please email connect@meculs.com " +
       "and we will help you complete your order."
     );
   }
@@ -176,7 +176,7 @@
           alert(
             "Your payment may have gone through, but we could not " +
             "confirm it automatically.\n\nPlease do NOT pay again. " +
-            "Email Jain.Rajneesh@meculs.com with your payment id:\n" +
+            "Email connect@meculs.com with your payment id:\n" +
             (response.razorpay_payment_id || "(not available)") +
             "\n\nand we will complete your order manually."
           );
@@ -313,7 +313,7 @@
       if (!note) {
         note = document.createElement("div");
         note.className = "meculs-inr-note";
-        note.textContent = "Priced in INR. For another currency, write to Jain.Rajneesh@meculs.com.";
+        note.textContent = "Priced in INR. For another currency, write to connect@meculs.com.";
         note.style.cssText = "display:none;margin-top:0.35rem;font-size:0.82rem;font-style:italic;";
         wrap.appendChild(note);
       }
