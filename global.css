@@ -1165,10 +1165,33 @@ a.mc-enq-btn--lg {
    the menu button instead. Slightly smaller menu text and tighter
    spacing now let the full menu show from about 1370px wide.
 ════════════════════════════════════════════════════════════════════ */
-@media (min-width: 900px) and (max-width: 1699px) {
-  .gh-nav { gap: 0.85rem; }
+/* Middle setting: comfortable spacing on 1500px+ screens */
+@media (min-width: 1500px) and (max-width: 1699px) {
+  .gh-nav { gap: 1.3rem; }
+  .gh-nav > li > a { font-size: 0.76rem; letter-spacing: 0.04em; }
+}
+/* Tighter on smaller laptops so the full menu still fits */
+@media (min-width: 900px) and (max-width: 1499px) {
+  .gh-nav { gap: 0.9rem; }
   .gh-nav > li > a { font-size: 0.72rem; letter-spacing: 0.03em; }
 }
 @media (min-width: 900px) and (max-width: 1599px) {
   .global-header { padding-left: 3%; padding-right: 3%; }
+}
+
+/* Footer: "Website Development" is itself the small heading (no separate "Websites" label) */
+.gf-sub-title a { color: inherit; text-decoration: none; }
+.gf-sub-title a:hover, .gf-sub-title a:focus-visible { color: var(--g-gold); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Header: "Free 20-minute call" gets a quiet FREE tag so visitors spot it */
+.gh-dropdown li a[href$="free-20-minute-fit-call"],
+.gh-mobile-sub li a[href$="free-20-minute-fit-call"] {
+  display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: #f4e4a1;
+}
+.gh-dropdown li a[href$="free-20-minute-fit-call"]::after,
+.gh-mobile-sub li a[href$="free-20-minute-fit-call"]::after {
+  content: 'FREE';
+  width: auto; height: auto; border-radius: 2px; margin-left: auto;
+  padding: 0.12rem 0.4rem; border: 1px solid var(--g-gold); background: transparent;
+  color: var(--g-gold); font-size: 0.55rem; font-weight: 700; letter-spacing: 0.14em;
 }
