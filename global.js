@@ -234,6 +234,15 @@
     }
   });
 
+  /* A page inside a dropdown: mark the item as current, and keep the
+     top-bar item (e.g. Services) lit so the visitor sees which section they are in. */
+  document.querySelectorAll('.gh-dropdown a.active, .gh-mobile-sub a.active').forEach(function (link) {
+    link.setAttribute('aria-current', 'page');
+    var item = link.closest('.gh-nav > li, .gh-mobile-nav > li');
+    var top = item ? item.querySelector(':scope > a') : null;
+    if (top) top.classList.add('active');
+  });
+
   /* ── Logo image fallback ──────────────────────────────────────── */
   document.querySelectorAll('.gh-logo img, .gf-logo img').forEach(function (img) {
     img.addEventListener('error', function () {

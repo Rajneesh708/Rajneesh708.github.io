@@ -50,7 +50,7 @@
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://meculs.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Individual &amp; Wellness", "item": "https://meculs.com/individual-services.html" },
+            { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://meculs.com/services.html" },
             { "@type": "ListItem", "position": 3, "name": "Which support fits me?", "item": "https://meculs.com/which-support.html" }
           ]
         }
@@ -917,6 +917,17 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
   .ws-card .ws-go{margin-top:auto;}
   .ws-card.ws-alt{background:var(--cream-deep);}
   .ws-note{max-width:760px;margin:40px auto 0;text-align:center;font-family:var(--serif);font-size:1.1rem;line-height:1.6;color:var(--ink-mute);}
+
+  .ws-group{margin-top:56px;scroll-margin-top:110px;}
+  .ws-group:first-child{margin-top:0;}
+  .ws-group-head{border-bottom:1px solid var(--gold-rule);padding-bottom:12px;}
+  .ws-group-head h2{font-family:var(--display);font-weight:600;font-size:1.7rem;line-height:1.2;color:var(--ink-strong);margin:0 0 4px;}
+  .ws-group-head p{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--ink-mute);margin:0;}
+  .ws-sig{font-family:var(--serif);font-style:italic;font-size:1.2rem;line-height:1.4;color:var(--gold-deep);margin:0 0 14px;}
+  .ws-sig span{display:block;font-family:var(--ui);font-style:normal;font-size:0.62rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:4px;}
+  .ws-unsure{margin-top:64px;padding:40px 28px;background:var(--cream-deep);border:1px solid var(--gold-rule);text-align:center;}
+  .ws-unsure h2{font-family:var(--display);font-weight:600;font-size:1.6rem;color:var(--ink-strong);margin:0 0 10px;}
+  .ws-unsure p{max-width:640px;margin:0 auto 22px;font-family:var(--serif);font-size:1.15rem;line-height:1.6;color:var(--ink-body);}
 </style>
 </head>
 <body>
@@ -963,6 +974,7 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
         </a>
         <ul class="gh-dropdown gh-dropdown--services">
           <li><a href="services.html">All Services</a></li>
+          <li><a href="which-support.html">Which support fits me?</a></li>
           <li class="gh-dropdown-label">Leadership &amp; Organisations</li>
           <li><a href="360-pulse-rate.html">360&deg; PULSE RATE&trade;</a></li>
           <li><a href="bespoke-coaching.html">Executive Coaching &ndash; Bespoke</a></li>
@@ -1066,6 +1078,7 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
       <a href="services.html">Services</a>
       <ul class="gh-mobile-sub gh-mobile-sub--services">
         <li><a href="services.html">All Services</a></li>
+        <li><a href="which-support.html">Which support fits me?</a></li>
         <li class="gh-mobile-label">Leadership &amp; Organisations</li>
         <li><a href="360-pulse-rate.html">360&deg; PULSE RATE&trade;</a></li>
         <li><a href="bespoke-coaching.html">Executive Coaching &ndash; Bespoke</a></li>
@@ -1133,16 +1146,17 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
     <div class="hero-text">
       <div class="dateline">
         <span>MECULS</span>
-        <span>Individual &amp; Wellness</span>
+        <span>All Services</span>
         <span>Finding the right fit</span>
       </div>
       <h1>Which support <em>fits me?</em></h1>
       <p class="hero-pull">
-        Start with what you are living with, not with a service name. Find the description closest to your situation &ndash; each one leads to the session built for it.
+        Start with what you are living with, not with a service name. Find the line closest to your situation &ndash; each one leads to the service built for it.
       </p>
       <div class="hero-btns">
-        <a href="begin-conversation.html" class="btn-ink">Begin a Conversation</a>
-        <a href="individual-services.html" class="btn-outline-warm">All Individual Services</a>
+        <a href="#leadership" class="btn-outline-warm">Leadership &amp; Organisations</a>
+        <a href="#research" class="btn-outline-warm">Research &amp; Analytics</a>
+        <a href="#individuals" class="btn-outline-warm">For Individuals</a>
       </div>
     </div>
   </div>
@@ -1150,62 +1164,159 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
 
 <section class="ws-cards" aria-label="Choose the description closest to your situation">
   <div class="ws-cards-inner">
-    <div class="ws-grid">
+
+    <div class="ws-group" id="leadership">
+      <div class="ws-group-head rev">
+        <h2>Leadership &amp; Organisations</h2>
+        <p>For leaders, boards and teams.</p>
+      </div>
+      <div class="ws-grid">
 
       <article class="ws-card rev">
-        <h3>Mind wellness <em>counselling.</em></h3>
-        <p class="ws-for">For adults carrying anxiety, burnout, unresolved emotion, or the prolonged weight of a question they have not allowed themselves to name.</p>
-        <p class="ws-lede">A space to bring what you have been carrying alone.</p>
-        <div class="ws-go"><a href="service-mind-wellness.html" class="inline-link">Read about this</a></div>
+        <p class="ws-sig"><span>Sounds like</span>A pattern that has not changed in years.</p>
+        <h3>360&deg; PULSE RATE&trade; &ndash; <em>Leadership Coaching.</em></h3>
+        <p class="ws-for">The diagnostic and coaching method at the centre of the practice. For senior leaders carrying a decision they keep getting wrong &ndash; and a pattern that has not changed despite training, feedback, or effort.</p>
+        <div class="ws-go"><a href="360-pulse-rate.html" class="inline-link">Read about this</a></div>
       </article>
 
       <article class="ws-card rev">
-        <h3>Consciousness <em>&amp; clarity coaching.</em></h3>
-        <p class="ws-for">For people at a crossroads &ndash; career, relationship, identity, direction.</p>
-        <p class="ws-lede">The work of seeing clearly what is actually driving your decisions &ndash; and what you are avoiding seeing.</p>
+        <p class="ws-sig"><span>Sounds like</span>The work is yours alone.</p>
+        <h3>Executive Coaching &ndash; <em>Bespoke.</em></h3>
+        <p class="ws-for">One-to-one coaching for senior leaders, fully shaped to the individual&rsquo;s organisational context, pressure points, and development goals. No template. No session plan reused.</p>
+        <div class="ws-go"><a href="bespoke-coaching.html" class="inline-link">Read about this</a></div>
+      </article>
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>A cohort that needs a shared frame.</p>
+        <h3>Corporate Programmes.</h3>
+        <p class="ws-for">Group coaching, simulations, and structured cohort engagements for newly promoted managers, senior leaders, and cross-functional teams. Includes The Executive Edge and the CFB Framework.</p>
+        <div class="ws-go"><a href="corporate-programs.html" class="inline-link">Read about this</a></div>
+      </article>
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>The same problem keeps surfacing under different names.</p>
+        <h3>Organisational Health <em>Consulting.</em></h3>
+        <p class="ws-for">Diagnosing and resolving the behavioural and psychological patterns that create dysfunction at the organisational level &ndash; beyond individual coaching. Board-level work on culture, decision architecture, and leadership coherence.</p>
+        <div class="ws-go"><a href="organisational-health-consulting.html" class="inline-link">Read about this</a></div>
+      </article>
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>Before any coaching begins.</p>
+        <h3>Personality Profiling &ndash; <em>MECULS System.</em></h3>
+        <p class="ws-for">Built on Jungian typology. Maps cognitive functions, shadow patterns, and leadership blind spots &ndash; the diagnostic foundation every coaching engagement rests on.</p>
+        <div class="ws-go"><a href="service-personality-profiling.html" class="inline-link">Read about this</a></div>
+      </article>
+      </div>
+    </div>
+
+    <div class="ws-group" id="research">
+      <div class="ws-group-head rev">
+        <h2>Research &amp; Analytics</h2>
+        <p>For decisions that need evidence.</p>
+      </div>
+      <div class="ws-grid">
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>Data your board can decide on.</p>
+        <h3>HR Analytics.</h3>
+        <p class="ws-for">Compensation benchmarking, people analytics, and the translation of HR data into board-grade decisions. Built on the SIOS framework Rajneesh authored at The Boston Consulting Group.</p>
+        <div class="ws-go"><a href="service-hr-analytics.html" class="inline-link">Read about this</a></div>
+      </article>
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>Too much data, not enough clarity.</p>
+        <h3>Data Science &amp; Analytics.</h3>
+        <p class="ws-for">Decision-grade analytics for organisations whose people, customer, or operational data is producing reports but not decisions. The work is in what the numbers actually argue for.</p>
+        <div class="ws-go"><a href="service-data-science-analytics.html" class="inline-link">Read about this</a></div>
+      </article>
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>A board question with no clean answer yet.</p>
+        <h3>Market Intelligence.</h3>
+        <p class="ws-for">Sector and competitor intelligence shaped to a specific board question. Not a market report. An answer &ndash; with the recommended decision and the trade-offs named honestly.</p>
+        <div class="ws-go"><a href="service-market-actionable-intelligence.html" class="inline-link">Read about this</a></div>
+      </article>
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>A hire that must not be wrong.</p>
+        <h3>Executive Search.</h3>
+        <p class="ws-for">Finding the right person, not the most impressive person. Each search is built on the same profiling and CFB lens applied in coaching &ndash; a psychological fit, not a CV match.</p>
+        <div class="ws-go"><a href="service-executive-search.html" class="inline-link">Read about this</a></div>
+      </article>
+      </div>
+    </div>
+
+    <div class="ws-group" id="individuals">
+      <div class="ws-group-head rev">
+        <h2>For Individuals</h2>
+        <p>For the person, and the family.</p>
+      </div>
+      <div class="ws-grid">
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>A recurring pattern you cannot name.</p>
+        <h3>Consciousness &amp; Clarity <em>Coaching.</em></h3>
+        <p class="ws-for">The work of seeing clearly what is actually driving your decisions &ndash; and what you are avoiding seeing. Conducted in conversation. Held until the pattern becomes visible.</p>
         <div class="ws-go"><a href="service-consciousness-clarity.html" class="inline-link">Read about this</a></div>
       </article>
 
       <article class="ws-card rev">
-        <h3>Counselling &ndash; <em>child to adult.</em></h3>
-        <p class="ws-for">For any adult or young person ready to bring what they are carrying into a professional space.</p>
-        <p class="ws-lede">A general counselling practice for the full span of human concerns that do not fit into a tidy category.</p>
-        <div class="ws-go"><a href="service-counselling.html" class="inline-link">Read about this</a></div>
+        <p class="ws-sig"><span>Sounds like</span>A quiet that has not come back.</p>
+        <h3>Mind Wellness &ndash; <em>Mynd CARE.</em></h3>
+        <p class="ws-for">A confidential professional space for adults carrying anxiety, burnout, unresolved emotion, or prolonged inner disquiet. Cure Anxiety, Restore Excellence &ndash; deliberate, structured, two-minds work.</p>
+        <div class="ws-go"><a href="service-mind-wellness.html" class="inline-link">Read about this</a></div>
       </article>
 
       <article class="ws-card rev">
-        <h3>Addiction <em>freedom.</em></h3>
-        <p class="ws-for">For people who have tried to quit and have not succeeded &ndash; and are ready to understand why.</p>
-        <p class="ws-lede">The cigarette, the drink, the screen, the habit &ndash; none of them is ever only about the substance. This work addresses the rest.</p>
+        <p class="ws-sig"><span>Sounds like</span>A habit that is not really about the habit.</p>
+        <h3>Addiction Freedom.</h3>
+        <p class="ws-for">The psychological cause of addiction, not its surface. A three-part path &ndash; meditation, conversation, creative expression. Smoking, alcohol, screen, work. The substance changes; the architecture does not.</p>
         <div class="ws-go"><a href="service-addiction-freedom.html" class="inline-link">Read about this</a></div>
       </article>
 
       <article class="ws-card rev">
-        <h3>For children &ndash; <em>focus, intelligence, good nature.</em></h3>
-        <p class="ws-for">For parents of children aged 7 to 17 &ndash; present and involved throughout the work.</p>
-        <p class="ws-lede">The years in which foundations are built are the years in which they can still be shaped.</p>
+        <p class="ws-sig"><span>Sounds like</span>The thing that does not have a name yet.</p>
+        <h3>Counselling.</h3>
+        <p class="ws-for">A general counselling practice for the full span of human concerns that do not fit a tidy category. Loss, transition, relationship, the slow shape of a difficult year.</p>
+        <div class="ws-go"><a href="service-counselling.html" class="inline-link">Read about this</a></div>
+      </article>
+
+      <article class="ws-card rev">
+        <p class="ws-sig"><span>Sounds like</span>A child who is bright but blocked.</p>
+        <h3>For Children &ndash; <em>Focus, Intelligence, Good Nature.</em></h3>
+        <p class="ws-for">The foundational capacities that shape the entire arc of a life, built with age-appropriate, parent-involved sessions for children aged seven to seventeen.</p>
         <div class="ws-go"><a href="service-children.html" class="inline-link">Read about this</a></div>
       </article>
 
       <article class="ws-card rev">
-        <h3>Meditation <em>as medicine.</em></h3>
-        <p class="ws-for">For anyone seeking a meditation practice that actually addresses the mind &ndash; not one that decorates a busy life.</p>
-        <p class="ws-lede">The return to the point before thought &ndash; and the deliberate practice of living from there.</p>
+        <p class="ws-sig"><span>Sounds like</span>A wish for stillness that has not been answerable.</p>
+        <h3>Meditation as Medicine.</h3>
+        <p class="ws-for">The precise, structured practice of returning to the point before thought &ndash; and learning to live from there. Not a relaxation method. A way of meeting the day from a different ground.</p>
         <div class="ws-go"><a href="service-zero-state-meditation.html" class="inline-link">Read about this</a></div>
       </article>
-
-      <article class="ws-card ws-alt rev">
-        <h3>I lead a team <em>or an organisation.</em></h3>
-        <p class="ws-for">The corporate work &ndash; leadership, organisational health, analytics and search &ndash; is on a separate page.</p>
-        <div class="ws-go"><a href="services.html" class="inline-link">See the corporate side</a></div>
-      </article>
-
-      <article class="ws-card ws-alt rev">
-        <h3>I am <em>still not sure.</em></h3>
-        <p class="ws-for">That is a common place to start. Describe what is going on in your own words. Rajneesh will tell you honestly whether this is the right work for you &ndash; and if it is not, he will say so.</p>
-        <div class="ws-go"><a href="begin-conversation.html" class="inline-link">Begin a Conversation</a></div>
-      </article>
+      </div>
     </div>
+
+    <div class="ws-group" id="website">
+      <div class="ws-group-head rev">
+        <h2>Websites</h2>
+        <p>For any organisation or practice.</p>
+      </div>
+      <div class="ws-grid">
+        <article class="ws-card rev">
+          <h3>Website <em>Development.</em></h3>
+          <p class="ws-for">Honest website development for any sector. Clean code, zero vulnerabilities, complete data protection. No shortcuts, no hidden compromises.</p>
+          <div class="ws-go"><a href="service-website-development.html" class="inline-link">Read about this</a></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="ws-unsure rev">
+      <h2>Still not sure?</h2>
+      <p>That is a common place to start. Describe what is going on in your own words. Rajneesh will tell you honestly whether this is the right work for you &ndash; and if it is not, he will say so.</p>
+      <a href="begin-conversation.html" class="btn-ink">Begin a Conversation</a>
+    </div>
+
     <p class="ws-note">Nothing on this page asks for your details. When you are ready, a booking takes only a few minutes.</p>
   </div>
 </section>
