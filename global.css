@@ -1115,3 +1115,60 @@ a.mc-enq-btn--lg {
 @media (prefers-reduced-motion: reduce) {
   .gh-dropdown, .gh-mobile-sub, .gh-nav > li > a .gh-arrow { transition: none; }
 }
+
+/* ══════════════════════════════════════════════════════════════════
+   FOOTER v6  (29 Nov 2026)  CALMER
+   Smaller type, fewer links, more space, quieter colours.
+════════════════════════════════════════════════════════════════════ */
+.global-footer { padding: 2.2rem 5% 1.1rem; }
+.gf-cta { padding: 1rem 1.4rem; margin: 0 0 2rem; gap: 1rem 2rem; }
+.gf-cta-eyebrow { font-size: 0.64rem; margin-bottom: 0.3rem; }
+.gf-cta-title { font-size: 1.2rem; line-height: 1.3; }
+.gf-btn { font-size: 0.7rem; padding: 0.7rem 1.2rem; }
+.gf-top { grid-template-columns: 1.1fr 3fr 1fr 1fr; gap: 2.4rem 2.6rem; padding-bottom: 1.6rem; }
+.gf-tagline { font-size: 0.82rem; line-height: 1.55; max-width: 18rem; }
+.gf-contact a, .gf-contact span { font-size: 0.84rem; }
+.gf-social { margin-top: 0.8rem; }
+.gf-social a { width: 30px; height: 30px; }
+.gf-col-title { font-size: 0.72rem; letter-spacing: 0.16em; margin-bottom: 1rem; }
+.gf-sub-title { font-size: 0.66rem; margin-bottom: 0.7rem; color: #c9d3e6; }
+.gf-links { gap: 0.5rem 1.6rem; grid-template-rows: none; grid-auto-flow: row; }
+.gf-links li a { font-size: 0.84rem; color: #b9c4d9; line-height: 1.4; }
+.gf-links li a:hover { color: var(--g-gold); }
+.gf-group:last-child .gf-links { grid-template-rows: none; }
+.gf-subs { gap: 1.4rem 2.2rem; }
+.gf-bottom-bar { padding: 0.9rem 0 0.7rem; }
+.gf-copy, .gf-legal a { font-size: 0.78rem; }
+.gf-ip { font-size: 0.9rem; color: #9fb0cc; padding-top: 0.7rem; }
+@media (min-width: 900px) and (max-width: 1279px) {
+  .gf-top { grid-template-columns: 1.4fr 1fr 1fr; }
+  .gf-brand { grid-column: auto; }
+  .gf-group--services { grid-column: 1 / -1; order: 5; }
+}
+@media (min-width: 1280px) {
+  .gf-top { grid-template-columns: 1.1fr 3fr 1fr 1fr; }
+  .gf-brand, .gf-group--services { grid-column: auto; }
+}
+@media (max-width: 899px) {
+  .gf-top { grid-template-columns: 1fr 1fr; gap: 1.6rem 2rem; }
+  .gf-tagline { max-width: none; }
+}
+@media (max-width: 640px) {
+  .gf-cta-title { font-size: 1.1rem; }
+  .gf-links li a { font-size: 0.88rem; }
+  .gf-top { grid-template-columns: 1fr; }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   HEADER FIT  (29 Nov 2026)
+   The full menu used to need a screen about 1650px wide; laptops got
+   the menu button instead. Slightly smaller menu text and tighter
+   spacing now let the full menu show from about 1370px wide.
+════════════════════════════════════════════════════════════════════ */
+@media (min-width: 900px) and (max-width: 1699px) {
+  .gh-nav { gap: 0.85rem; }
+  .gh-nav > li > a { font-size: 0.72rem; letter-spacing: 0.03em; }
+}
+@media (min-width: 900px) and (max-width: 1599px) {
+  .global-header { padding-left: 3%; padding-right: 3%; }
+}
