@@ -997,3 +997,121 @@ a.mc-enq-btn--lg {
   color: var(--g-gold);
   font-size: 0.55rem; font-weight: 700; letter-spacing: 0.14em;
 }
+
+
+/* ══════════════════════════════════════════════════════════════════
+   FOOTER v4  (29 Nov 2026)
+   - "Where to begin" band at the top, with the two main buttons
+   - Services shown as 3 labelled columns, same groups as the menu
+   - clearer column headings, calmer hover, visible keyboard focus
+════════════════════════════════════════════════════════════════════ */
+.gf-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.3rem 2.4rem;
+  padding: 1.6rem 1.8rem;
+  margin: 0 0 2.4rem;
+  border: 1px solid var(--g-gold-border);
+  border-left: 3px solid var(--g-gold);
+  background: linear-gradient(90deg, rgba(212,175,55,0.12), rgba(212,175,55,0.02));
+}
+.gf-cta-eyebrow {
+  display: block;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--g-gold);
+  margin: 0 0 0.55rem;
+}
+.gf-cta-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0;
+  max-width: 36rem;
+}
+.gf-cta-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.gf-btn {
+  display: inline-block;
+  font-family: 'Archivo', sans-serif;
+  font-size: 0.76rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  line-height: 1.2;
+  text-decoration: none;
+  padding: 0.9rem 1.5rem;
+  border: 1px solid var(--g-gold);
+  border-radius: 2px;
+  transition: background 0.2s, color 0.2s;
+}
+.gf-btn--gold { background: var(--g-gold); color: #1a1305; }
+.gf-btn--gold:hover { background: #e4bf47; }
+.gf-btn--line { background: transparent; color: var(--g-gold); }
+.gf-btn--line:hover { background: var(--g-gold-dim); }
+
+.gf-col-title {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--g-gold-border);
+}
+.gf-subs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(max-content, 1fr));
+  gap: 1.6rem 2.6rem;
+}
+/* Connect has 7 links: keep them in one tidy column */
+.gf-group:last-child .gf-links { grid-template-rows: repeat(7, auto); }
+.gf-sub .gf-links {
+  grid-auto-flow: row;
+  grid-template-rows: none;
+  gap: 0.55rem;
+}
+.gf-sub-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  line-height: 1.3;
+  color: #e6ecf7;
+  margin: 0 0 0.8rem;
+  white-space: nowrap;
+}
+.gf-sub-title::before {
+  content: '';
+  flex: none;
+  width: 6px; height: 6px;
+  background: var(--g-gold);
+  transform: rotate(45deg);
+}
+.gf-sub-title--next { margin-top: 1.3rem; }
+.gf-links li a { text-underline-offset: 4px; }
+.gf-links li a:hover, .gf-legal a:hover, .gf-contact a:hover { text-decoration: underline; }
+
+@media (max-width: 899px) {
+  .gf-subs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .gf-sub-title { white-space: normal; }
+}
+@media (max-width: 640px) {
+  .gf-cta { padding: 1.3rem 1.2rem; }
+  .gf-cta-title { font-size: 1.28rem; }
+  .gf-cta-actions { width: 100%; }
+  .gf-btn { flex: 1 1 100%; text-align: center; }
+  .gf-subs { grid-template-columns: 1fr; gap: 1.2rem; }
+  .gf-sub .gf-links { grid-template-columns: 1fr 1fr; gap: 0.7rem 1.2rem; }
+  .gf-collapsible .gf-subs { display: none; }
+  .gf-collapsible.gf-open .gf-subs { display: grid; padding: 1rem 0 0.4rem; }
+  .gf-collapsible.gf-open .gf-subs .gf-links { padding: 0; }
+  .gf-col-title { padding-bottom: 0.9rem; }
+}
+
+/* Visible keyboard focus in the header and footer (helps keyboard users and screen readers) */
+.global-header a:focus-visible,
+.global-footer a:focus-visible,
+.gh-mobile-menu a:focus-visible,
+.gf-col-title:focus-visible {
+  outline: 2px solid var(--g-gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .gh-dropdown, .gh-mobile-sub, .gh-nav > li > a .gh-arrow { transition: none; }
+}

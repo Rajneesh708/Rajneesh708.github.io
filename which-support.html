@@ -930,10 +930,10 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
   .ws-unsure p{max-width:640px;margin:0 auto 22px;font-family:var(--serif);font-size:1.15rem;line-height:1.6;color:var(--ink-body);}
 
   /* Category bar: stays under the site header while you scroll, so you can switch category any time */
-  .ws-jump{position:sticky;top:calc(var(--g-nav-h,72px) + var(--tagline-fixed-h,0px));z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 14px;margin:-24px 0 28px;background:rgba(245,239,226,0.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--gold-rule);box-shadow:0 6px 18px rgba(26,22,18,0.08);}
-  .ws-jump-label{font-family:var(--ui);font-size:0.62rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-mute);margin-right:6px;}
-  .ws-jump a{font-family:var(--ui);font-size:0.72rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;color:var(--gold-deep);border:1px solid var(--gold-rule);background:var(--cream-light);padding:7px 12px;transition:background .2s,color .2s,border-color .2s;}
-  .ws-jump a:hover,.ws-jump a:focus-visible{background:var(--ink-strong);color:var(--cream-light);border-color:var(--ink-strong);}
+  .ws-jump{position:sticky;top:calc(var(--g-nav-h,72px) + var(--tagline-fixed-h,0px));z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:12px 16px;margin:-24px 0 32px;background:#1a1612;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);box-shadow:0 10px 26px rgba(26,22,18,0.28);}
+  .ws-jump-label{font-family:var(--ui);font-size:0.66rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-right:8px;}
+  .ws-jump a{font-family:var(--ui);font-size:0.74rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;color:#f5efe2;border:1px solid rgba(212,175,55,0.55);background:transparent;padding:8px 14px;transition:background .2s,color .2s,border-color .2s;}
+  .ws-jump a:hover,.ws-jump a:focus-visible{background:var(--gold);color:#1a1612;border-color:var(--gold);}
   .ws-group{scroll-margin-top:calc(var(--g-nav-h,72px) + var(--tagline-fixed-h,0px) + 84px);}
   html{scroll-behavior:smooth;}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
@@ -1343,6 +1343,17 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
      --------------------------------------------------------------- -->
   <footer class="global-footer">
 
+  <div class="gf-cta">
+    <div class="gf-cta-text">
+      <span class="gf-cta-eyebrow">Where to begin</span>
+      <p class="gf-cta-title">Not sure which service fits? Start with what you are living with &ndash; and find the right one.</p>
+    </div>
+    <div class="gf-cta-actions">
+      <a href="which-support.html" class="gf-btn gf-btn--gold">Which support fits me?</a>
+      <a href="begin-conversation.html" class="gf-btn gf-btn--line">Begin a Conversation</a>
+    </div>
+  </div>
+
   <div class="gf-top">
 
     <div class="gf-brand">
@@ -1375,24 +1386,43 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
 
     <div class="gf-group gf-group--services">
       <span class="gf-col-title">Services</span>
-      <ul class="gf-links">
-        <li><a href="360-pulse-rate.html">360&deg; PULSE RATE&trade;</a></li>
-        <li><a href="bespoke-coaching.html">Executive Coaching</a></li>
-        <li><a href="corporate-programs.html">Corporate Programmes</a></li>
-        <li><a href="organisational-health-consulting.html">Organisational Health</a></li>
-        <li><a href="service-personality-profiling.html">Personality Profiling</a></li>
-        <li><a href="service-hr-analytics.html">HR Analytics</a></li>
-        <li><a href="service-data-science-analytics.html">Data Science</a></li>
-        <li><a href="service-market-actionable-intelligence.html">Market Intelligence</a></li>
-        <li><a href="service-executive-search.html">Executive Search</a></li>
-        <li><a href="service-consciousness-clarity.html">Consciousness &amp; Clarity</a></li>
-        <li><a href="service-mind-wellness.html">Mind Wellness</a></li>
-        <li><a href="service-addiction-freedom.html">Addiction Freedom</a></li>
-        <li><a href="service-counselling.html">Counselling</a></li>
-        <li><a href="service-children.html">For Children</a></li>
-        <li><a href="service-zero-state-meditation.html">Meditation as Medicine</a></li>
-        <li><a href="service-website-development.html">Website Development</a></li>
-      </ul>
+      <div class="gf-subs">
+      <div class="gf-sub">
+        <span class="gf-sub-title">Leadership &amp; Organisations</span>
+        <ul class="gf-links">
+          <li><a href="360-pulse-rate.html">360&deg; PULSE RATE&trade;</a></li>
+          <li><a href="bespoke-coaching.html">Executive Coaching</a></li>
+          <li><a href="corporate-programs.html">Corporate Programmes</a></li>
+          <li><a href="organisational-health-consulting.html">Organisational Health</a></li>
+          <li><a href="service-personality-profiling.html">Personality Profiling</a></li>
+        </ul>
+      </div>
+      <div class="gf-sub">
+        <span class="gf-sub-title">Research &amp; Analytics</span>
+        <ul class="gf-links">
+          <li><a href="service-hr-analytics.html">HR Analytics</a></li>
+          <li><a href="service-data-science-analytics.html">Data Science</a></li>
+          <li><a href="service-market-actionable-intelligence.html">Market Intelligence</a></li>
+          <li><a href="service-executive-search.html">Executive Search</a></li>
+        </ul>
+        <span class="gf-sub-title gf-sub-title--next">Websites</span>
+        <ul class="gf-links">
+          <li><a href="service-website-development.html">Website Development</a></li>
+        </ul>
+      </div>
+      <div class="gf-sub">
+        <span class="gf-sub-title">For Individuals</span>
+        <ul class="gf-links">
+          <li><a href="individual-services.html">Individual &amp; Wellness</a></li>
+          <li><a href="service-consciousness-clarity.html">Consciousness &amp; Clarity</a></li>
+          <li><a href="service-mind-wellness.html">Mind Wellness</a></li>
+          <li><a href="service-addiction-freedom.html">Addiction Freedom</a></li>
+          <li><a href="service-counselling.html">Counselling</a></li>
+          <li><a href="service-children.html">For Children</a></li>
+          <li><a href="service-zero-state-meditation.html">Meditation as Medicine</a></li>
+        </ul>
+      </div>
+      </div>
     </div>
 
     <div class="gf-group">
@@ -1416,8 +1446,11 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
     <div class="gf-group">
       <span class="gf-col-title">Connect</span>
       <ul class="gf-links">
-        <li><a href="cv-portal.html">The CV Portal</a></li>
+        <li><a href="which-support.html">Which support fits me?</a></li>
         <li><a href="begin-conversation.html">Begin a Conversation</a></li>
+        <li><a href="cv-portal.html">The CV Portal</a></li>
+        <li><a href="paid-services.html">Paid Services</a></li>
+        <li><a href="wellness-services.html">Wellness Services</a></li>
         <li><a href="corporate-enquiry.html">Corporate Enquiry</a></li>
         <li><a href="website-enquiry.html">Website Enquiry</a></li>
       </ul>
