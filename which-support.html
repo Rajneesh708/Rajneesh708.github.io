@@ -928,6 +928,16 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
   .ws-unsure{margin-top:64px;padding:40px 28px;background:var(--cream-deep);border:1px solid var(--gold-rule);text-align:center;}
   .ws-unsure h2{font-family:var(--display);font-weight:600;font-size:1.6rem;color:var(--ink-strong);margin:0 0 10px;}
   .ws-unsure p{max-width:640px;margin:0 auto 22px;font-family:var(--serif);font-size:1.15rem;line-height:1.6;color:var(--ink-body);}
+
+  /* Category bar: stays under the site header while you scroll, so you can switch category any time */
+  .ws-jump{position:sticky;top:calc(var(--g-nav-h,72px) + var(--tagline-fixed-h,0px));z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 14px;margin:-24px 0 28px;background:rgba(245,239,226,0.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--gold-rule);box-shadow:0 6px 18px rgba(26,22,18,0.08);}
+  .ws-jump-label{font-family:var(--ui);font-size:0.62rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-mute);margin-right:6px;}
+  .ws-jump a{font-family:var(--ui);font-size:0.72rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;color:var(--gold-deep);border:1px solid var(--gold-rule);background:var(--cream-light);padding:7px 12px;transition:background .2s,color .2s,border-color .2s;}
+  .ws-jump a:hover,.ws-jump a:focus-visible{background:var(--ink-strong);color:var(--cream-light);border-color:var(--ink-strong);}
+  .ws-group{scroll-margin-top:calc(var(--g-nav-h,72px) + var(--tagline-fixed-h,0px) + 84px);}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+  @media (max-width:680px){.ws-jump{padding:8px 10px;gap:6px 6px;}.ws-jump-label{width:100%;}.ws-jump a{font-size:0.62rem;padding:6px 8px;}.ws-group{scroll-margin-top:calc(var(--g-nav-h,72px) + 120px);}}
 </style>
 </head>
 <body>
@@ -1164,6 +1174,13 @@ html>body:nth-of-type(1)>div:nth-of-type(1)>section:nth-of-type(6)>div:nth-of-ty
 
 <section class="ws-cards" aria-label="Choose the description closest to your situation">
   <div class="ws-cards-inner">
+    <nav class="ws-jump" aria-label="Jump to a category">
+      <span class="ws-jump-label">Choose a category</span>
+      <a href="#leadership">Leadership &amp; Organisations</a>
+      <a href="#research">Research &amp; Analytics</a>
+      <a href="#individuals">For Individuals</a>
+      <a href="#website">Websites</a>
+    </nav>
 
     <div class="ws-group" id="leadership">
       <div class="ws-group-head rev">

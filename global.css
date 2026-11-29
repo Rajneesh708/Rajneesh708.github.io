@@ -864,14 +864,68 @@ a.mc-enq-btn--lg {
 .gh-dropdown li a.active:hover,
 .gh-dropdown li a.active:focus { color: var(--g-gold); }
 
+/* Group headings = categories: gold, bold, diamond marker, gold rule.
+   Not clickable. Clearly different from "page you are on" (white + bar + dot). */
 .gh-dropdown-label {
-  color: rgba(255,255,255,0.5);
-  border-bottom: 1px solid var(--g-rule);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--g-gold);
+  font-weight: 700;
+  border-bottom: 1px solid var(--g-gold-border);
   margin: 0 1.3rem 0.3rem;
   padding-left: 0;
   padding-right: 0;
   cursor: default;
 }
+.gh-dropdown-label::before,
+.gh-dropdown--services .gh-dropdown-divider + li > a::before {
+  content: '';
+  flex: none;
+  width: 7px; height: 7px;
+  background: var(--g-gold);
+  transform: rotate(45deg);
+}
+/* Website Development is a category of its own: same look, but it is a link */
+.gh-dropdown--services .gh-dropdown-divider + li > a {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--g-gold);
+  font-weight: 700;
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* "Which support fits me?" = the easy way to choose: gold button-style row with a START HERE tag */
+.gh-dropdown li a[href="which-support.html"] {
+  margin: 0.15rem 0.8rem 0.4rem;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--g-gold-border);
+  border-left: 3px solid var(--g-gold);
+  border-radius: 3px;
+  background: linear-gradient(90deg, rgba(212,175,55,0.26), rgba(212,175,55,0.08));
+  color: #f4e4a1;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.gh-dropdown li a[href="which-support.html"]::before { content: '\2726'; color: var(--g-gold); font-size: 0.8rem; }
+.gh-dropdown li a[href="which-support.html"]::after {
+  content: 'START HERE';
+  width: auto; height: auto; border-radius: 2px;
+  margin-left: auto;
+  padding: 0.12rem 0.4rem;
+  border: 1px solid var(--g-gold);
+  background: transparent;
+  color: var(--g-gold);
+  font-size: 0.52rem; font-weight: 700; letter-spacing: 0.14em;
+  vertical-align: baseline;
+}
+.gh-dropdown li a[href="which-support.html"]:hover,
+.gh-dropdown li a[href="which-support.html"]:focus { color: #ffffff; background: linear-gradient(90deg, rgba(212,175,55,0.38), rgba(212,175,55,0.16)); }
 
 .gh-nav > li > a.active:not(.gh-cta) { box-shadow: inset 0 -2px 0 var(--g-gold); }
 
@@ -893,8 +947,53 @@ a.mc-enq-btn--lg {
 }
 .gh-mobile-nav > li > a.active { color: var(--g-gold); }
 .gh-mobile-label {
-  color: rgba(255,255,255,0.5);
-  border-bottom: 1px solid var(--g-rule);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--g-gold);
+  border-bottom: 1px solid var(--g-gold-border);
   margin-right: 1rem;
   cursor: default;
+}
+.gh-mobile-label::before,
+.gh-mobile-divider + li > a::before {
+  content: '';
+  flex: none;
+  width: 7px; height: 7px;
+  background: var(--g-gold);
+  transform: rotate(45deg);
+}
+.gh-mobile-divider + li > a {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--g-gold);
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.gh-mobile-sub li a[href="which-support.html"] {
+  margin: 0.3rem 1rem 0.5rem -0.2rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--g-gold-border);
+  border-left: 3px solid var(--g-gold);
+  border-radius: 3px;
+  background: linear-gradient(90deg, rgba(212,175,55,0.26), rgba(212,175,55,0.08));
+  color: #f4e4a1;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.gh-mobile-sub li a[href="which-support.html"]::before { content: '\2726'; color: var(--g-gold); }
+.gh-mobile-sub li a[href="which-support.html"]::after {
+  content: 'START HERE';
+  width: auto; height: auto; border-radius: 2px;
+  margin-left: auto;
+  padding: 0.12rem 0.4rem;
+  border: 1px solid var(--g-gold);
+  background: transparent;
+  color: var(--g-gold);
+  font-size: 0.55rem; font-weight: 700; letter-spacing: 0.14em;
 }
