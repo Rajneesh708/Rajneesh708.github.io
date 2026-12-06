@@ -298,6 +298,7 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 1.5rem;
+      flex-wrap: wrap;
       margin-bottom: 1.1rem;
     }
     .ps-card__name {
@@ -322,7 +323,9 @@
     }
     .ps-card__price-wrap {
       text-align: right;
-      flex-shrink: 0;
+      flex-shrink: 1;
+      min-width: 0;
+      max-width: 100%;
     }
     .ps-card__price {
       font-family: var(--display);
