@@ -1028,6 +1028,17 @@
   /* ------------------------------------------------------------------
      CLOSING  -  the one dark band on the page, before the footer
   ----------------------------------------------------------------- */
+  /* This Week band (just below the first screen) */
+  .h-week { background:#000814; border-top:1px solid rgba(212,175,55,0.35); border-bottom:1px solid rgba(212,175,55,0.35); padding:3rem 6vw; }
+  .h-week-in { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr); gap:3rem; align-items:center; }
+  .h-week-fig { display:block; position:relative; aspect-ratio:4/3; overflow:hidden; border:1px solid rgba(212,175,55,0.5); box-shadow:0 18px 40px rgba(0,0,0,0.45); transform:rotate(-1.5deg); background:#001233; }
+  .h-week-fig img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .8s ease; }
+  .h-week-fig:hover img { transform:scale(1.06); }
+  .h-week-label { display:block; font-size:0.85rem; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:#d4af37; margin:0 0 0.7rem; }
+  .h-week-title { font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:clamp(1.9rem,3.6vw,2.7rem); line-height:1.12; color:#fff; margin:0 0 0.8rem; }
+  .h-week-title em { display:block; font-style:italic; color:#d4af37; font-weight:500; }
+  .h-week-text { margin:0 0 1.4rem; font-size:1.08rem; line-height:1.65; color:rgba(255,255,255,0.92); }
+  @media (max-width:820px) { .h-week-in { grid-template-columns:1fr; gap:1.8rem; } .h-week-fig { transform:none; } }
   .h-close {
     background:
       radial-gradient(ellipse 55% 50% at 50% 30%, rgba(212,175,55,0.08) 0%, transparent 60%),
@@ -1368,6 +1379,8 @@
     </ul>
   </nav>
 
+  <a href="this-week.html" class="gh-week" aria-label="This Week at MECULS: a new service every Monday"><span class="gh-week-dot" aria-hidden="true"></span>This Week</a>
+
   <button class="gh-toggle" id="ghToggle" aria-label="Open navigation" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
@@ -1377,6 +1390,7 @@
   <ul class="gh-mobile-nav">
 
     <li><a href="about-meculs.html">About MECULS</a></li>
+    <li><a href="this-week.html">This Week</a></li>
 
     <li>
       <a href="how-meculs-works.html">How MECULS Works</a>
@@ -1503,6 +1517,19 @@
   </div>
 </section>
 
+
+<!-- --- THIS WEEK AT MECULS band: changes every Monday (js/this-week-teaser.js) --- -->
+<section class="h-week" aria-label="This week at MECULS">
+  <div class="h-week-in">
+    <a href="this-week.html" class="h-week-fig" id="hwFig" hidden tabindex="-1" aria-hidden="true"><img id="hwImg" src="" alt="" width="800" height="600" loading="lazy"></a>
+    <div>
+      <span class="h-week-label" id="hwLabel">This week at MECULS</span>
+      <h2 class="h-week-title" id="hwTitle">One service in focus.<em>A new one every Monday.</em></h2>
+      <p class="h-week-text" id="hwText">Six quiet ways into one way of working. Take a look when you have a few minutes. No sign-up.</p>
+      <a href="this-week.html" class="btn-outline-gold" id="hwBtn">See this week</a>
+    </div>
+  </div>
+</section>
 
 <!-- --- 02  -  PROOF STRIP ------------------------------------------- -->
 <section class="h-proof" aria-label="Documented proof">
@@ -1999,6 +2026,7 @@
         <li><a href="how-meculs-works.html">How MECULS Works</a></li>
         <li><a href="the-approach.html">The Approach</a></li>
         <li><a href="our-work-proof.html">Our Work Proof</a></li>
+        <li><a href="this-week.html">This Week</a></li>
         <li><a href="insights.html">Insights</a></li>
       </ul>
     </div>
@@ -2036,6 +2064,7 @@
 </div><!-- /.page -->
 
 <script src="global.js"></script>
+<script src="js/this-week-teaser.js"></script>
 <script src="js/pages/index.js"></script>
 
 </body>

@@ -384,4 +384,10 @@
     <loc>https://meculs.com/contact.html</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
+  <url>
+    <loc>https://meculs.com/this-week.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

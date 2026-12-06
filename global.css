@@ -1195,3 +1195,49 @@ a.mc-enq-btn--lg {
   padding: 0.12rem 0.4rem; border: 1px solid var(--g-gold); background: transparent;
   color: var(--g-gold); font-size: 0.55rem; font-weight: 700; letter-spacing: 0.14em;
 }
+
+/* ══════════════════════════════════════════════════════════════════
+   THIS WEEK pill (added Dec 2026)
+   Desktop: sits at the right end of the Feel Proud strip.
+   Compact header (hamburger) and phones: sits between logo and menu button.
+════════════════════════════════════════════════════════════════════ */
+.gh-week {
+  position: absolute;
+  top: calc(var(--g-nav-h) + 0.28rem);
+  right: 5%;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.28rem 0.85rem;
+  font-family: 'Archivo', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: #d4af37;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid rgba(212,175,55,0.6);
+  border-radius: 999px;
+  background: rgba(0,8,20,0.6);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.gh-week:hover, .gh-week:focus-visible { background: #d4af37; color: #000814; }
+.gh-week-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: #d4af37;
+  animation: ghWeekPulse 2.4s ease-in-out infinite;
+}
+.gh-week:hover .gh-week-dot, .gh-week:focus-visible .gh-week-dot { background: #000814; }
+@keyframes ghWeekPulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .gh-week-dot { animation: none; } }
+/* keep the wrapped tagline text clear of the pill on desktop */
+@media (min-width: 900px) { .gh-tagline-sub { padding-right: calc(5% + 8.5rem); } }
+/* hamburger layouts: pill moves into the header bar, next to the menu button */
+@media (max-width: 899px) {
+  .gh-week { position: static; margin-left: auto; margin-right: 0.7rem; }
+}
+.global-header.gh-compact .gh-week { position: static; margin-left: auto; margin-right: 0.7rem; }
+@media (max-width: 380px) { .gh-week { padding: 0.25rem 0.6rem; font-size: 0.68rem; letter-spacing: 0.1em; } }
