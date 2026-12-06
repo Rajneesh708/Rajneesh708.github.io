@@ -324,6 +324,12 @@
         if (need > room) header.classList.add('gh-compact');
       }
     }
+    var st = tag && tag.querySelector('strong');
+    if (st && st.getBoundingClientRect().width) {
+      /* left edge of the word after "Feel Proud:", used to line up the This Week pill */
+      var hr = header.getBoundingClientRect();
+      document.documentElement.style.setProperty('--gh-week-left', (st.getBoundingClientRect().right + parseFloat(getComputedStyle(st).marginRight) - hr.left) + 'px');
+    }
     if (tag) {
       var h = tag.offsetHeight;
       var fixed = getComputedStyle(tag).position === 'fixed';

@@ -8,7 +8,7 @@ body{margin:0;background:var(--tw-ink);color:var(--tw-text);font-family:var(--tw
 .tw-page::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 12%,rgba(212,175,55,0.10) 0%,transparent 60%);pointer-events:none}
 .tw-hero{position:relative;padding:4rem 6vw 3.5rem;text-align:center;isolation:isolate}
 .tw-hero-in{max-width:880px;margin:0 auto}
-.tw-eyebrow{font-size:0.9rem;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:var(--tw-gold);margin:0 0 1.3rem}
+.tw-eyebrow{display:inline-block;font-size:0.9rem;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#e3bf45;background:rgba(0,8,20,0.78);border:1px solid rgba(212,175,55,0.55);padding:0.55rem 1.2rem;margin:0 0 1.4rem}
 .tw-h1{display:flex;flex-direction:column;gap:0.2rem;font-family:var(--tw-serif);font-weight:600;font-size:clamp(2.4rem,6.4vw,4.8rem);line-height:1.05;letter-spacing:-0.02em;color:#fff;margin:0 0 1.5rem;text-shadow:0 4px 24px rgba(0,0,0,0.5)}
 .tw-h1 .tw-gold{color:#e3bf45;text-shadow:0 2px 14px rgba(0,8,20,0.9),0 0 2px rgba(0,8,20,0.6)}
 .tw-lede{font-size:1.2rem;color:var(--tw-text);max-width:720px;margin:0 auto 1.2rem}
@@ -90,3 +90,5 @@ body{margin:0;background:var(--tw-ink);color:var(--tw-text);font-family:var(--tw
 .tw-next-line{font-family:var(--tw-serif);font-style:italic;font-size:1.5rem;line-height:1.35;color:var(--tw-soft);margin:0 0 1rem}
 .tw-next-link{color:var(--tw-gold);font-weight:600;text-decoration:none}
 .tw-next-link:hover,.tw-next-link:focus-visible{text-decoration:underline}
+
+.tw-mirror-q{text-shadow:0 1px 8px rgba(0,8,20,0.9)}

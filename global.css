@@ -1241,3 +1241,20 @@ a.mc-enq-btn--lg {
 }
 .global-header.gh-compact .gh-week { position: static; margin-left: auto; margin-right: 0.7rem; }
 @media (max-width: 380px) { .gh-week { padding: 0.25rem 0.6rem; font-size: 0.68rem; letter-spacing: 0.1em; } }
+
+/* This Week as a normal menu item (wide screens) and pill (hamburger layouts) */
+.gh-nav > li > a.gh-nav-week { gap: 0.5rem; color: #fff; font-weight: 600; }
+.gh-nav > li > a.gh-nav-week:hover { color: var(--g-gold); }
+.gh-nav-week .gh-week-dot { flex-shrink: 0; }
+/* wide layout: pill hidden, menu item shown */
+/* menu item only where there is room (1800px and wider); below that the pill sits at the right of the Feel Proud strip */
+.gh-nav-week-li { display: none; }
+@media (min-width: 1800px) {
+  .gh-nav-week-li { display: list-item; }
+  .global-header:not(.gh-compact) .gh-week { display: none; }
+}
+/* hamburger layouts, tablet and compact laptop: pill sits beside the logo, left edge level with the word "Choosing" */
+@media (min-width: 681px) {
+  .global-header.gh-compact .gh-week { position: absolute; left: var(--gh-week-left, 8rem); top: 50%; right: auto; margin: 0; transform: translateY(-50%); }
+}
+@media (max-width: 899px) and (min-width: 681px) { .gh-week { position: absolute; left: var(--gh-week-left, 8rem); top: 50%; right: auto; margin: 0; transform: translateY(-50%); } }
