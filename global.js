@@ -328,7 +328,9 @@
     if (st && st.getBoundingClientRect().width) {
       /* left edge of the word after "Feel Proud:", used to line up the This Week pill */
       var hr = header.getBoundingClientRect();
-      document.documentElement.style.setProperty('--gh-week-left', (st.getBoundingClientRect().right + parseFloat(getComputedStyle(st).marginRight) - hr.left) + 'px');
+      var wl = st.getBoundingClientRect().right + parseFloat(getComputedStyle(st).marginRight) - hr.left;
+      if (logo) { wl = Math.max(wl, logo.getBoundingClientRect().right - hr.left + 14); }   /* never touch the logo */
+      document.documentElement.style.setProperty('--gh-week-left', wl + 'px');
     }
     if (tag) {
       var h = tag.offsetHeight;

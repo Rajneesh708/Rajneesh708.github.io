@@ -1247,11 +1247,17 @@ a.mc-enq-btn--lg {
 .gh-nav > li > a.gh-nav-week:hover { color: var(--g-gold); }
 .gh-nav-week .gh-week-dot { flex-shrink: 0; }
 /* wide layout: pill hidden, menu item shown */
-/* menu item only where there is room (1800px and wider); below that the pill sits at the right of the Feel Proud strip */
+/* menu item only where there is room (1480px and wider); below that the pill sits at the right of the Feel Proud strip */
 .gh-nav-week-li { display: none; }
-@media (min-width: 1800px) {
+@media (min-width: 1480px) {
   .gh-nav-week-li { display: list-item; }
   .global-header:not(.gh-compact) .gh-week { display: none; }
+}
+/* a little tighter between 1480 and 1799 so the extra item fits beside the others */
+@media (min-width: 1480px) and (max-width: 1799px) {
+  .gh-nav { gap: 0.7rem; }
+  .gh-nav > li > a { letter-spacing: 0.02em; }
+  .gh-cta { padding-left: 1rem !important; padding-right: 1rem !important; letter-spacing: 0.06em !important; }
 }
 /* hamburger layouts, tablet and compact laptop: pill sits beside the logo, left edge level with the word "Choosing" */
 @media (min-width: 681px) {

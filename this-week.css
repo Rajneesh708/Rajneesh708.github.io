@@ -92,3 +92,15 @@ body{margin:0;background:var(--tw-ink);color:var(--tw-text);font-family:var(--tw
 .tw-next-link:hover,.tw-next-link:focus-visible{text-decoration:underline}
 
 .tw-mirror-q{text-shadow:0 1px 8px rgba(0,8,20,0.9)}
+
+/* Tablet and phone: a gentle tilt on the boxes too, like the first MECULS homepage */
+@media (max-width:1023px) and (prefers-reduced-motion:no-preference){
+  .tw-card:nth-child(odd){--r:-1.3deg}
+  .tw-card:nth-child(even){--r:1.3deg;margin-top:1.4rem}
+  .tw-card.tw-in{transform:rotate(var(--r))}
+  .tw-grid-wrap{padding-left:6vw;padding-right:6vw}
+}
+@media (max-width:640px) and (prefers-reduced-motion:no-preference){
+  .tw-card:nth-child(odd){--r:-1.6deg}
+  .tw-card:nth-child(even){--r:1.6deg;margin-top:0}
+}
