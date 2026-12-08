@@ -1214,10 +1214,10 @@ a.mc-enq-btn--lg {
 /* under ABOUT MECULS (the About link keeps its place in the row) */
 .gh-nav > li > a.gh-nav-week {
   position: absolute;
-  top: calc(100% - 2px);
+  top: calc(100% + 3px);
   left: 0;
   padding: 0;
-  line-height: 1.4;
+  line-height: 1.3;
   gap: 0.45rem;
   color: #fff;
   font-weight: 600;
@@ -1255,4 +1255,23 @@ a.mc-enq-btn--lg {
 /* tablet and compact laptop: beside the logo, left edge level with the word "Choosing"; centred between top and bottom of the bar */
 @media (min-width: 681px) {
   .gh-week { position: absolute; left: var(--gh-week-left, 8rem); top: 50%; transform: translateY(calc(-50% + 0.6px)); margin: 0; }
+}
+
+/* ABOUT MECULS is a little tighter top and bottom, so its underline (on the About page) sits well clear of THIS WEEK below it */
+.gh-nav > li:first-child > a:first-child { padding-top: 0.15rem; padding-bottom: 0.15rem; }
+
+/* tiny gold NEW next to THIS WEEK (kept on purpose) */
+.gh-nav-week::after, .gh-week::after, .gf-week::after, .gh-mobile-nav a[href="this-week.html"]::after {
+  content: 'NEW';
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 1px 4px 0;
+  border: 1px solid rgba(212,175,55,0.8);
+  border-radius: 2px;
+  color: #d4af37;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  vertical-align: middle;
 }
