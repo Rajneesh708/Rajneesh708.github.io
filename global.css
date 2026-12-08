@@ -1200,7 +1200,7 @@ a.mc-enq-btn--lg {
    THIS WEEK (added Dec 2026)
    Laptop and desktop: small "THIS WEEK" link directly under ABOUT MECULS,
    and in the footer. Hamburger layouts (tablet, phone, small laptops):
-   a rounded "THIS WEEK" tag in the header bar, beside the logo.
+   a plain "THIS WEEK" label in the header bar, beside the logo.
 ════════════════════════════════════════════════════════════════════ */
 .gh-week-dot {
   display: inline-block; flex-shrink: 0;
@@ -1214,7 +1214,7 @@ a.mc-enq-btn--lg {
 /* under ABOUT MECULS (the About link keeps its place in the row) */
 .gh-nav > li > a.gh-nav-week {
   position: absolute;
-  top: calc(100% - 8px);
+  top: calc(100% - 2px);
   left: 0;
   padding: 0;
   line-height: 1.4;
@@ -1234,7 +1234,7 @@ a.mc-enq-btn--lg {
   display: none;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.3rem 0.85rem;
+  padding: 0.3rem 0;
   font-family: 'Archivo', sans-serif;
   font-size: 0.8rem;
   font-weight: 600;
@@ -1244,17 +1244,15 @@ a.mc-enq-btn--lg {
   color: #fff;
   text-decoration: none;
   white-space: nowrap;
-  border: 1px solid rgba(212,175,55,0.6);
-  border-radius: 999px;
-  transition: color 0.25s ease, border-color 0.25s ease;
+  transition: color 0.25s ease;
 }
-.gh-week:hover, .gh-week:focus-visible { color: #d4af37; border-color: #d4af37; }
+.gh-week:hover, .gh-week:focus-visible { color: #d4af37; }
 @media (max-width: 899px) { .gh-week { display: inline-flex; } }
 .global-header.gh-compact .gh-week { display: inline-flex; }
 /* phone: next to the menu button */
-@media (max-width: 680px) { .gh-week { margin-left: auto; margin-right: 0.7rem; } }
-@media (max-width: 380px) { .gh-week { padding: 0.25rem 0.6rem; font-size: 0.74rem; letter-spacing: 0.03em; } }
+@media (max-width: 680px) { .gh-week { margin-left: auto; margin-right: 0.7rem; position: relative; top: 0.6px; } }
+@media (max-width: 380px) { .gh-week { font-size: 0.74rem; letter-spacing: 0.03em; } }
 /* tablet and compact laptop: beside the logo, left edge level with the word "Choosing"; centred between top and bottom of the bar */
 @media (min-width: 681px) {
-  .gh-week { position: absolute; left: var(--gh-week-left, 8rem); top: 50%; transform: translateY(-50%); margin: 0; }
+  .gh-week { position: absolute; left: var(--gh-week-left, 8rem); top: 50%; transform: translateY(calc(-50% + 0.6px)); margin: 0; }
 }
