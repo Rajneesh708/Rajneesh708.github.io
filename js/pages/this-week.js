@@ -118,7 +118,7 @@
           "read": {
                 "title": "Why Industry Is Trapped",
                 "href": "blog-why-industry-is-trapped.html",
-                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "img": "images/this-week/tw-read-w02.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
           "credit": "",
@@ -195,7 +195,7 @@
           "read": {
                 "title": "What Do We Stay Alive For: Why Do We Never Get It",
                 "href": "blog-what-do-we-stay-alive-for.html",
-                "img": "images/this-week/tw-blog-what-do-we-stay-alive-for-hero.jpg",
+                "img": "images/this-week/tw-read-w03.jpg",
                 "text": "Why purpose is not discovered but already being enacted – and why most questions about meaning are requests for permission, not clarity."
           },
           "credit": "",
@@ -268,7 +268,7 @@
           "read": {
                 "title": "Why Industry Is Trapped",
                 "href": "blog-why-industry-is-trapped.html",
-                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "img": "images/this-week/tw-read-w04.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
           "credit": "",
@@ -344,7 +344,7 @@
           "read": {
                 "title": "Ego in Self & Others: Accept, Not Eliminate",
                 "href": "blog-ego-accept-not-eliminate.html",
-                "img": "images/this-week/tw-blog-ego-accept-not-eliminate-hero.jpg",
+                "img": "images/this-week/tw-read-w05.jpg",
                 "text": "Why ego is structural, not a flaw to overcome – and why elimination is itself an ego project."
           },
           "credit": "",
@@ -417,7 +417,7 @@
           "read": {
                 "title": "Ego: Accept, Not Eliminate",
                 "href": "blog-ego-accept-not-eliminate.html",
-                "img": "images/blog-ego-accept-not-eliminate/blog-ego-accept-not-eliminate-hero.jpg",
+                "img": "images/this-week/tw-read-w06.jpg",
                 "text": "Why ego is structural, not a flaw to overcome – and why elimination is itself an ego project."
           },
           "credit": "",
@@ -493,7 +493,7 @@
           "read": {
                 "title": "Being Busy: The Real Story",
                 "href": "blog-being-busy-the-real-story.html",
-                "img": "images/this-week/tw-blog-being-busy-the-real-story-hero.jpg",
+                "img": "images/this-week/tw-read-w07.jpg",
                 "text": "The difference between being busy and being productive – why activity without direction creates the illusion of progress."
           },
           "credit": "",
@@ -566,7 +566,7 @@
           "read": {
                 "title": "Why Industry Is Trapped",
                 "href": "blog-why-industry-is-trapped.html",
-                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "img": "images/this-week/tw-read-w08.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
           "credit": "",
@@ -642,7 +642,7 @@
           "read": {
                 "title": "The war no one talks about",
                 "href": "blog-the-war-no-one-talks-about.html",
-                "img": "images/this-week/tw-meditation-lone-tree.jpg",
+                "img": "images/this-week/tw-read-w09.jpg",
                 "text": "The quiet war between stated values and actual choices – the specific restlessness most senior leaders carry but rarely name."
           },
           "credit": "",
@@ -715,7 +715,7 @@
           "read": {
                 "title": "Why Industry Is Trapped",
                 "href": "blog-why-industry-is-trapped.html",
-                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "img": "images/this-week/tw-read-w10.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
           "credit": "",
@@ -791,7 +791,7 @@
           "read": {
                 "title": "A Peaceful Life Is a Reality",
                 "href": "blog-a-peaceful-life-is-a-reality.html",
-                "img": "images/this-week/tw-blog-a-peaceful-life-is-a-reality-hero.jpg",
+                "img": "images/this-week/tw-read-w11.jpg",
                 "text": "Why peace is not the absence of conflict but structural coherence under pressure – and how to build it."
           },
           "credit": "",
