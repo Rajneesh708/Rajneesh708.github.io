@@ -52,6 +52,72 @@
       credit: ''
     },
     {
+          "name": "360° Pulse Rate",
+          "page": "360-pulse-rate.html",
+          "title": "The same mistake, made again.",
+          "title2": "The pattern is not in the training.",
+          "lede": "When a capable leader repeats the same decision under pressure, it is not a missing skill. It is a pattern below the level where effort reaches. This work finds it, names it, and rebuilds it.",
+          "heroImg": "images/360-pulse-rate/360-pulse-rate-pressure.jpg",
+          "mirror": [
+                "The same decision, wrong again, under pressure.",
+                "A pattern that has survived every course.",
+                "Feedback that is heard and not followed.",
+                "Knowing what to do and not doing it."
+          ],
+          "teaser": "The same mistake, made again. The pattern is not in the training.",
+          "boxes": [
+                {
+                      "img": "images/360-pulse-rate/360-pulse-rate-pressure.jpg",
+                      "h": "The repeat",
+                      "p": [
+                            "When did you last make a decision you knew was wrong, and then make it again? That repeat is not forgetfulness. It is structure."
+                      ]
+                },
+                {
+                      "img": "images/360-pulse-rate/360-pulse-rate-archive.jpg",
+                      "h": "Below effort",
+                      "p": [
+                            "Training cannot reach it. Frameworks cannot reach it. The pattern works exactly where conscious effort does not."
+                      ]
+                },
+                {
+                      "img": "images/360-pulse-rate/360-pulse-rate-evidence.jpg",
+                      "h": "Two halves",
+                      "p": [
+                            "PULSE finds where leadership momentum breaks. RATE redesigns the inner structure that broke it."
+                      ]
+                },
+                {
+                      "img": "images/executive-golden-strategy-meeting.jpg",
+                      "h": "Built on Jung",
+                      "p": [
+                            "Not adapted from him. Twenty-two years of study, from the first file in 2009."
+                      ]
+                },
+                {
+                      "img": "images/premium-golden-boardroom.jpg",
+                      "h": "A named block",
+                      "p": [
+                            "Not a category or a label. The specific block governing how this leader decides, speaks and holds authority."
+                      ]
+                },
+                {
+                      "img": "images/real-leadership-meeting.jpg",
+                      "h": "Measured",
+                      "p": [
+                            "25–50% cognitive potential released at BCG, 2019–2020. A documented return on the engagement cost."
+                      ]
+                }
+          ],
+          "read": {
+                "title": "Why Industry Is Trapped",
+                "href": "blog-why-industry-is-trapped.html",
+                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
+          },
+          "credit": ""
+    },
+    {
           "name": "Counselling",
           "page": "service-counselling.html",
           "title": "Sometimes a person is not broken.",
@@ -122,6 +188,72 @@
           "credit": ""
     },
     {
+          "name": "Executive Coaching (Bespoke)",
+          "page": "bespoke-coaching.html",
+          "title": "Leadership quality",
+          "title2": "is a business risk.",
+          "lede": "The people who most need this work rarely ask for it. A senior leader thinks alone. A new manager has authority and no one to tell them what it is. This is one-to-one work, built around one person.",
+          "heroImg": "images/bespoke-coaching/bespoke-coaching-isolation.jpg",
+          "mirror": [
+                "Nobody around you can hear the truth.",
+                "Strong, and quietly very alone.",
+                "Promoted last year, still finding your feet.",
+                "No place to think aloud without a cost."
+          ],
+          "teaser": "Leadership quality is a business risk.",
+          "boxes": [
+                {
+                      "img": "images/bespoke-coaching/bespoke-coaching-isolation.jpg",
+                      "h": "Skill is not the gap",
+                      "p": [
+                            "A leader who is internally stuck absorbs every new skill and changes nothing."
+                      ]
+                },
+                {
+                      "img": "images/bespoke-coaching/bespoke-coaching-dawn.jpg",
+                      "h": "The invisible layer",
+                      "p": [
+                            "Identity, pressure, inner dialogue. That is where leadership either changes or does not."
+                      ]
+                },
+                {
+                      "img": "images/bespoke-coaching/bespoke-coaching-method.jpg",
+                      "h": "Strategic isolation",
+                      "p": [
+                            "Senior leaders carry pressure with no safe place to think. That costs more than anyone says."
+                      ]
+                },
+                {
+                      "img": "images/transformative-approach-coaching.jpg",
+                      "h": "The new manager",
+                      "p": [
+                            "Weak feedback breeds silent culture decay long before anyone names it."
+                      ]
+                },
+                {
+                      "img": "images/real-leadership-meeting.jpg",
+                      "h": "One to one",
+                      "p": [
+                            "Designed for one leader in one organisation. No template. No session plan reused."
+                      ]
+                },
+                {
+                      "img": "images/insight-to-action-decisive.jpg",
+                      "h": "Personally done",
+                      "p": [
+                            "By Rajneesh. Not a programme that scales by copying."
+                      ]
+                }
+          ],
+          "read": {
+                "title": "Why Industry Is Trapped",
+                "href": "blog-why-industry-is-trapped.html",
+                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
+          },
+          "credit": ""
+    },
+    {
           "name": "Consciousness & Clarity",
           "page": "service-consciousness-clarity.html",
           "title": "The problem you keep trying to fix",
@@ -186,6 +318,72 @@
                 "title": "Ego in Self & Others: Accept, Not Eliminate",
                 "href": "blog-ego-accept-not-eliminate.html",
                 "img": "images/this-week/tw-blog-ego-accept-not-eliminate-hero.jpg",
+                "text": "Why ego is structural, not a flaw to overcome – and why elimination is itself an ego project."
+          },
+          "credit": ""
+    },
+    {
+          "name": "Personality Profiling",
+          "page": "service-personality-profiling.html",
+          "title": "What a person cannot say about themselves",
+          "title2": "is already written in what they have said.",
+          "lede": "A CV, a LinkedIn history and years of writing are a record of what someone chose to show. This work reads the patterns inside it, connects them, and gives them words the person recognises.",
+          "heroImg": "images/this-week/tw-pp-1.jpg",
+          "mirror": [
+                "A CV that reads well and says nothing.",
+                "A candidate everyone likes and no one can describe.",
+                "Two people on paper who cannot work together.",
+                "A hire you cannot explain afterwards."
+          ],
+          "teaser": "What a person cannot say about themselves is already written in what they have said.",
+          "boxes": [
+                {
+                      "img": "images/this-week/tw-pp-1.jpg",
+                      "h": "Already written",
+                      "p": [
+                            "Every person has been writing their own profile for years."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-pp-2.jpg",
+                      "h": "Not a test",
+                      "p": [
+                            "The person does not sit anything. The reading is done on what they have already left in the world."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-pp-3.jpg",
+                      "h": "Identify",
+                      "p": [
+                            "What do they return to, what do they avoid, where do the words soften or sharpen."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-pp-4.jpg",
+                      "h": "Connect",
+                      "p": [
+                            "Patterns alone suggest. Patterns in relation to each other diagnose."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-pp-5.jpg",
+                      "h": "Make them talk",
+                      "p": [
+                            "A profile the person recognises on first reading and cannot put down on the second."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-pp-6.jpg",
+                      "h": "Not for AI",
+                      "p": [
+                            "AI can polish words. It cannot give shape to the journey behind them."
+                      ]
+                }
+          ],
+          "read": {
+                "title": "Ego: Accept, Not Eliminate",
+                "href": "blog-ego-accept-not-eliminate.html",
+                "img": "images/blog-ego-accept-not-eliminate/blog-ego-accept-not-eliminate-hero.jpg",
                 "text": "Why ego is structural, not a flaw to overcome – and why elimination is itself an ego project."
           },
           "credit": ""
@@ -260,6 +458,72 @@
           "credit": ""
     },
     {
+          "name": "Corporate Programmes",
+          "page": "corporate-programs.html",
+          "title": "When leaders are promoted,",
+          "title2": "the real work is invisible.",
+          "lede": "Technical excellence earns the promotion. What happens inside the leader decides whether they lead. A twelve-week programme for newly promoted leaders, built on personality profiling, group work and one-to-one coaching.",
+          "heroImg": "images/executive-golden-strategy-meeting.jpg",
+          "mirror": [
+                "Your best performer is struggling as a leader.",
+                "Promoted for the wrong reason.",
+                "A polite course that changed nothing.",
+                "No one inside can say what needs to be said."
+          ],
+          "teaser": "When leaders are promoted, the real work is invisible.",
+          "boxes": [
+                {
+                      "img": "images/executive-golden-strategy-meeting.jpg",
+                      "h": "The wrong reason",
+                      "p": [
+                            "Performance does not predict leadership."
+                      ]
+                },
+                {
+                      "img": "images/premium-golden-boardroom.jpg",
+                      "h": "Invisible blocks",
+                      "p": [
+                            "Fear of exposure, trouble trusting, over-control. None of it shows in a review."
+                      ]
+                },
+                {
+                      "img": "images/real-leadership-meeting.jpg",
+                      "h": "Not training",
+                      "p": [
+                            "Frameworks teach. A blocked leader absorbs them and changes nothing."
+                      ]
+                },
+                {
+                      "img": "images/founded-meculs-team.jpg",
+                      "h": "The outsider",
+                      "p": [
+                            "Your own HR cannot tell a new DGM their style is built on fear. A coach can."
+                      ]
+                },
+                {
+                      "img": "images/integrated-methodology-simulation.webp",
+                      "h": "Twelve weeks",
+                      "p": [
+                            "Profiling and baseline, application and practice, assessment and report."
+                      ]
+                },
+                {
+                      "img": "images/insight-to-action-decisive.jpg",
+                      "h": "Measured shift",
+                      "p": [
+                            "Behaviour measured against baseline, with a final report to the organisation."
+                      ]
+                }
+          ],
+          "read": {
+                "title": "Why Industry Is Trapped",
+                "href": "blog-why-industry-is-trapped.html",
+                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
+          },
+          "credit": ""
+    },
+    {
           "name": "Addiction Freedom",
           "page": "service-addiction-freedom.html",
           "title": "The addiction is not the problem.",
@@ -325,6 +589,72 @@
                 "href": "blog-the-war-no-one-talks-about.html",
                 "img": "images/this-week/tw-meditation-lone-tree.jpg",
                 "text": "The quiet war between stated values and actual choices – the specific restlessness most senior leaders carry but rarely name."
+          },
+          "credit": ""
+    },
+    {
+          "name": "Organisational Health",
+          "page": "organisational-health-consulting.html",
+          "title": "The third CHRO has just resigned.",
+          "title2": "The problem is still here.",
+          "lede": "When one leader changes and nothing else does, the leader was never the problem. The system was. This work reads the patterns in the room and changes them.",
+          "heroImg": "images/organisational-health-consulting/org-health-ancient-tree.jpg",
+          "mirror": [
+                "The same problem under a different name.",
+                "Leaders replaced, nothing changed.",
+                "Agreed in the meeting, ignored after it.",
+                "Something everyone knows and no one says."
+          ],
+          "teaser": "The third CHRO has just resigned. The problem is still here.",
+          "boxes": [
+                {
+                      "img": "images/organisational-health-consulting/org-health-ancient-tree.jpg",
+                      "h": "The faces change",
+                      "p": [
+                            "The pattern at the operating layer does not."
+                      ]
+                },
+                {
+                      "img": "images/organisational-health-consulting/org-health-canopy.jpg",
+                      "h": "The room, not the leader",
+                      "p": [
+                            "Who speaks, who defers, what gets agreed and quietly dropped."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-org-1.jpg",
+                      "h": "Patterns have sources",
+                      "p": [
+                            "The personalities in the leadership layer and the incentives built around them."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-org-2.jpg",
+                      "h": "Decision architecture",
+                      "p": [
+                            "Who actually decides, at what level, with what information. Not the org chart."
+                      ]
+                },
+                {
+                      "img": "images/premium-golden-boardroom.jpg",
+                      "h": "Leadership coherence",
+                      "p": [
+                            "Who is aligned, who is in conflict, and the named source of each conflict."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-seedling.jpg",
+                      "h": "Ninety days",
+                      "p": [
+                            "A change plan that can be tested, not a three-year roadmap."
+                      ]
+                }
+          ],
+          "read": {
+                "title": "Why Industry Is Trapped",
+                "href": "blog-why-industry-is-trapped.html",
+                "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
+                "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
           "credit": ""
     },
@@ -395,6 +725,246 @@
                 "img": "images/this-week/tw-blog-a-peaceful-life-is-a-reality-hero.jpg",
                 "text": "Why peace is not the absence of conflict but structural coherence under pressure – and how to build it."
           },
+          "credit": ""
+    },
+    {
+          "name": "Executive Search",
+          "page": "service-executive-search.html",
+          "title": "The shortlist is not",
+          "title2": "a long list with a number attached.",
+          "lede": "Five names, each one a serious candidate. The evaluation is done before the list is sent, not in your interview calendar. 300+ placements in India and Dubai.",
+          "heroImg": "images/this-week/tw-es-1.jpg",
+          "mirror": [
+                "Twelve CVs and no clear choice.",
+                "A hire that must not be wrong.",
+                "Interviews that fill the calendar and close nothing.",
+                "A candidate who looked right on paper."
+          ],
+          "teaser": "The shortlist is not a long list with a number attached.",
+          "boxes": [
+                {
+                      "img": "images/this-week/tw-es-1.jpg",
+                      "h": "Five, not fifteen",
+                      "p": [
+                            "Industry shortlists run ten to fifteen names. Most are sourced, not evaluated."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-es-2.jpg",
+                      "h": "1 : 5",
+                      "p": [
+                            "For every five names submitted, one is hired."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-es-3.jpg",
+                      "h": "300+",
+                      "p": [
+                            "Strategic placements across India and Dubai."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-es-4.jpg",
+                      "h": "Read before submitted",
+                      "p": [
+                            "At senior level, a personality reading happens before the name goes to you."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-es-5.jpg",
+                      "h": "Same-day CVs",
+                      "p": [
+                            "Speed without turning a person into a keyword match."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-es-6.jpg",
+                      "h": "Fit, not a CV match",
+                      "p": [
+                            "The same profiling lens used in coaching."
+                      ]
+                }
+          ],
+          "credit": ""
+    },
+    {
+          "name": "HR Analytics",
+          "page": "service-hr-analytics.html",
+          "title": "Most sector data tells you what already happened.",
+          "title2": "This one tells you what to do next.",
+          "lede": "SIOS, the Sector Intelligence Operating System, is an instrument built to produce decisions, not reports. Built for The Boston Consulting Group, then built further.",
+          "heroImg": "images/service-hr-analytics/service-hr-analytics-instrument.jpg",
+          "mirror": [
+                "A benchmark report read once, filed forever.",
+                "Third quartile, and no idea why.",
+                "Slides, but no decision.",
+                "Compensation data you cannot act on."
+          ],
+          "teaser": "Sector data that arrives as a report and sits there.",
+          "boxes": [
+                {
+                      "img": "images/service-hr-analytics/service-hr-analytics-instrument.jpg",
+                      "h": "Report vs system",
+                      "p": [
+                            "A report is read once. A system is used."
+                      ]
+                },
+                {
+                      "img": "images/service-hr-analytics/service-hr-analytics-sector.jpg",
+                      "h": "So what?",
+                      "p": [
+                            "Every output is held against that question. If it is not a decision, it is not finished."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-hra-1.jpg",
+                      "h": "One source of truth",
+                      "p": [
+                            "No hardcoded numbers. Every view comes from one master database."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-hra-2.jpg",
+                      "h": "22 KPI views",
+                      "p": [
+                            "Nine compensation levels. IT, green energy and mobility."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-hra-3.jpg",
+                      "h": "Built for BCG",
+                      "p": [
+                            "An external brief that went beyond the brief."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-hra-4.jpg",
+                      "h": "Board-grade",
+                      "p": [
+                            "Translating HR data into what a board can decide on."
+                      ]
+                }
+          ],
+          "credit": ""
+    },
+    {
+          "name": "Data Science & Analytics",
+          "page": "service-data-science-analytics.html",
+          "title": "Data is only worth what",
+          "title2": "the person holding it decides to do.",
+          "lede": "From sector benchmarking to farmer tools, mutual funds to investment returns, one standard runs through all of it: the decision the data enables. Six live projects.",
+          "heroImg": "images/this-week/tw-ds-1.jpg",
+          "mirror": [
+                "Plenty of reports, no decisions.",
+                "A dashboard nobody opens twice.",
+                "Data that is accurate and not useful.",
+                "A question that needs an answer by Friday."
+          ],
+          "teaser": "Too much data, not enough clarity.",
+          "boxes": [
+                {
+                      "img": "images/this-week/tw-ds-1.jpg",
+                      "h": "The question",
+                      "p": [
+                            "Not what the data shows. What will the person do differently because of it."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-ds-2.jpg",
+                      "h": "Backward from the decision",
+                      "p": [
+                            "Data architecture, tool and output are built from the answer."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-ds-3.jpg",
+                      "h": "SIOS",
+                      "p": [
+                            "22 KPI views, nine compensation levels. Built for BCG, extended into green energy."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-ds-4.jpg",
+                      "h": "Seedball",
+                      "p": [
+                            "A full market tool and report for an emerging agricultural product."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-ds-5.jpg",
+                      "h": "GauVansh",
+                      "p": [
+                            "A farmer operating system that works on a basic phone in a field."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-ds-6.jpg",
+                      "h": "India MF Engine",
+                      "p": [
+                            "2,000+ mutual funds tracked, allocation intelligence without a broker in the room."
+                      ]
+                }
+          ],
+          "credit": ""
+    },
+    {
+          "name": "Market Intelligence",
+          "page": "service-market-actionable-intelligence.html",
+          "title": "By the time the market tells you,",
+          "title2": "it is too late to move first.",
+          "lede": "Intelligence that produces a decision before the window closes, not a report that arrives after it. Sold alone or as the answer layer of a data science project.",
+          "heroImg": "images/this-week/tw-mi-1.jpg",
+          "mirror": [
+                "You heard about it after your competitor did.",
+                "A market report that arrived too late.",
+                "Enter now, wait, or walk away?",
+                "A company you are about to hire from or buy."
+          ],
+          "teaser": "By the time the market tells you, it is too late to move first.",
+          "boxes": [
+                {
+                      "img": "images/this-week/tw-mi-1.jpg",
+                      "h": "The window is the work",
+                      "p": [
+                            "A decision made before the window closes."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-mi-2.jpg",
+                      "h": "Sector",
+                      "p": [
+                            "Where the sector is going before it has announced it."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-mi-3.jpg",
+                      "h": "Company",
+                      "p": [
+                            "A reading of one company before you hire from it, buy it or compete with it."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-mi-4.jpg",
+                      "h": "Market entry",
+                      "p": [
+                            "Whether to enter, when, and with what."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-mi-5.jpg",
+                      "h": "Investment",
+                      "p": [
+                            "The real return, the real risk and the question the investment is asking."
+                      ]
+                },
+                {
+                      "img": "images/this-week/tw-mi-6.jpg",
+                      "h": "Same day",
+                      "p": [
+                            "A decision you can act on the day you receive it."
+                      ]
+                }
+          ],
           "credit": ""
     }
   ];
