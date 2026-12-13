@@ -47,7 +47,7 @@
           door: { text: 'Begin a conversation', href: 'begin-conversation.html' } }
       ],
       read: { title: 'A Peaceful Life Is a Reality', href: 'blog-a-peaceful-life-is-a-reality.html',
-              img: 'images/blog-a-peaceful-life-is-a-reality/blog-a-peaceful-life-is-a-reality-hero.jpg',
+              img: 'images/this-week/tw-read-w01.jpg',
               text: 'Why peace is not the absence of conflict but structural coherence under pressure – and how to build it.' },
       credit: ''
     },
