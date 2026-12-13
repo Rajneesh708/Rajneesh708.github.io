@@ -57,7 +57,7 @@
           "title": "The same mistake, made again.",
           "title2": "The pattern is not in the training.",
           "lede": "When a capable leader repeats the same decision under pressure, it is not a missing skill. It is a pattern below the level where effort reaches. This work finds it, names it, and rebuilds it.",
-          "heroImg": "images/360-pulse-rate/360-pulse-rate-pressure.jpg",
+          "heroImg": "images/this-week/tw-w02-hero.jpg",
           "mirror": [
                 "The same decision, wrong again, under pressure.",
                 "A pattern that has survived every course.",
@@ -67,42 +67,48 @@
           "teaser": "The same mistake, made again. The pattern is not in the training.",
           "boxes": [
                 {
-                      "img": "images/360-pulse-rate/360-pulse-rate-pressure.jpg",
+                      "img": "images/this-week/tw-w02-b1.jpg",
+                      "alt": "Sand running through an hourglass",
                       "h": "The repeat",
                       "p": [
                             "When did you last make a decision you knew was wrong, and then make it again? That repeat is not forgetfulness. It is structure."
                       ]
                 },
                 {
-                      "img": "images/360-pulse-rate/360-pulse-rate-archive.jpg",
+                      "img": "images/this-week/tw-w02-b2.jpg",
+                      "alt": "Sunlight sparkling on moving water",
                       "h": "Below effort",
                       "p": [
                             "Training cannot reach it. Frameworks cannot reach it. The pattern works exactly where conscious effort does not."
                       ]
                 },
                 {
-                      "img": "images/360-pulse-rate/360-pulse-rate-evidence.jpg",
+                      "img": "images/this-week/tw-w02-b3.jpg",
+                      "alt": "Smooth stones balanced at sunset",
                       "h": "Two halves",
                       "p": [
                             "PULSE finds where leadership momentum breaks. RATE redesigns the inner structure that broke it."
                       ]
                 },
                 {
-                      "img": "images/executive-golden-strategy-meeting.jpg",
+                      "img": "images/this-week/tw-w02-b4.jpg",
+                      "alt": "A curved library wall of books lit by daylight",
                       "h": "Built on Jung",
                       "p": [
                             "Not adapted from him. Twenty-two years of study, from the first file in 2009."
                       ]
                 },
                 {
-                      "img": "images/premium-golden-boardroom.jpg",
+                      "img": "images/this-week/tw-w02-b5.jpg",
+                      "alt": "A key in a door lock",
                       "h": "A named block",
                       "p": [
                             "Not a category or a label. The specific block governing how this leader decides, speaks and holds authority."
                       ]
                 },
                 {
-                      "img": "images/real-leadership-meeting.jpg",
+                      "img": "images/this-week/tw-w02-b6.jpg",
+                      "alt": "A yellow tape measure and steel rulers on a white surface",
                       "h": "Measured",
                       "p": [
                             "25–50% cognitive potential released at BCG, 2019–2020. A documented return on the engagement cost."
@@ -115,7 +121,8 @@
                 "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Quiet glass meeting room in bright daylight"
     },
     {
           "name": "Counselling",
@@ -123,7 +130,7 @@
           "title": "Sometimes a person is not broken.",
           "title2": "They are in pieces.",
           "lede": "One-to-one work for grief, crisis, and the times when a relationship – with another person or with oneself – has come apart in ways that are hard to name.",
-          "heroImg": "images/this-week/tw-meditation-lone-tree.jpg",
+          "heroImg": "images/this-week/tw-w03-hero.jpg",
           "mirror": [
                 "A grief that does not follow a timeline.",
                 "Too much happening at once.",
@@ -132,28 +139,32 @@
           "teaser": "Sometimes a person is not broken. They are in pieces.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-begin-conversation-hero.jpg",
+                      "img": "images/this-week/tw-w03-b1.jpg",
+                      "alt": "Hands holding a warm cup",
                       "h": "Held, not hurried",
                       "p": [
                             "The counsellor’s role is not to hand the person a completed picture. It is to sit with them while they find which piece goes where – at the pace that is honest for them."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-close-still-water.jpg",
+                      "img": "images/this-week/tw-w03-b2.jpg",
+                      "alt": "Calm water over pale pebbles",
                       "h": "Grief and loss",
                       "p": [
                             "Grief does not respond to being managed. It responds to being witnessed. The counselling creates space for that witnessing, without rushing toward acceptance before the person is ready."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-close-misty-mountains.jpg",
+                      "img": "images/this-week/tw-w03-b3.jpg",
+                      "alt": "Golden mist over hills at sunrise",
                       "h": "Crisis and overwhelm",
                       "p": [
                             "The counselling does not solve the crisis. It gives the person a room in which to be in it without being alone in it."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-kintsugi-bowl.jpg",
+                      "img": "images/this-week/tw-w03-b4.jpg",
+                      "alt": "A bowl repaired with gold, in the kintsugi style",
                       "h": "The Kintsugi principle",
                       "p": [
                             "Kintsugi is the Japanese art of repairing broken pottery with gold – not hiding the cracks but honouring them.",
@@ -161,14 +172,16 @@
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-seedling.jpg",
+                      "img": "images/this-week/tw-w03-b5.jpg",
+                      "alt": "Two women talking in a bright cafe",
                       "h": "What happens",
                       "p": [
                             "No tools, no questionnaires, no homework. Only conversation, presence, and the patience to stay with what is true for as long as it takes."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-waiting-teacup.jpg",
+                      "img": "images/this-week/tw-w03-b6.jpg",
+                      "alt": "An open door in a white house",
                       "h": "When you are ready",
                       "p": [
                             "The room is already ready. Whoever walks in is the right person."
@@ -185,7 +198,8 @@
                 "img": "images/this-week/tw-blog-what-do-we-stay-alive-for-hero.jpg",
                 "text": "Why purpose is not discovered but already being enacted – and why most questions about meaning are requests for permission, not clarity."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "A sunlit path through trees"
     },
     {
           "name": "Executive Coaching (Bespoke)",
@@ -193,7 +207,7 @@
           "title": "Leadership quality",
           "title2": "is a business risk.",
           "lede": "The people who most need this work rarely ask for it. A senior leader thinks alone. A new manager has authority and no one to tell them what it is. This is one-to-one work, built around one person.",
-          "heroImg": "images/bespoke-coaching/bespoke-coaching-isolation.jpg",
+          "heroImg": "images/this-week/tw-w04-hero.jpg",
           "mirror": [
                 "Nobody around you can hear the truth.",
                 "Strong, and quietly very alone.",
@@ -203,42 +217,48 @@
           "teaser": "Leadership quality is a business risk.",
           "boxes": [
                 {
-                      "img": "images/bespoke-coaching/bespoke-coaching-isolation.jpg",
+                      "img": "images/this-week/tw-w04-b1.jpg",
+                      "alt": "Sticky notes on a whiteboard",
                       "h": "Skill is not the gap",
                       "p": [
                             "A leader who is internally stuck absorbs every new skill and changes nothing."
                       ]
                 },
                 {
-                      "img": "images/bespoke-coaching/bespoke-coaching-dawn.jpg",
+                      "img": "images/this-week/tw-w04-b2.jpg",
+                      "alt": "A plant by a window with soft curtains",
                       "h": "The invisible layer",
                       "p": [
                             "Identity, pressure, inner dialogue. That is where leadership either changes or does not."
                       ]
                 },
                 {
-                      "img": "images/bespoke-coaching/bespoke-coaching-method.jpg",
+                      "img": "images/this-week/tw-w04-b3.jpg",
+                      "alt": "An empty armchair in a bright room",
                       "h": "Strategic isolation",
                       "p": [
                             "Senior leaders carry pressure with no safe place to think. That costs more than anyone says."
                       ]
                 },
                 {
-                      "img": "images/transformative-approach-coaching.jpg",
+                      "img": "images/this-week/tw-w04-b4.jpg",
+                      "alt": "A small team meeting in a bright room",
                       "h": "The new manager",
                       "p": [
                             "Weak feedback breeds silent culture decay long before anyone names it."
                       ]
                 },
                 {
-                      "img": "images/real-leadership-meeting.jpg",
+                      "img": "images/this-week/tw-w04-b5.jpg",
+                      "alt": "Two women in a one-to-one conversation on a sofa",
                       "h": "One to one",
                       "p": [
                             "Designed for one leader in one organisation. No template. No session plan reused."
                       ]
                 },
                 {
-                      "img": "images/insight-to-action-decisive.jpg",
+                      "img": "images/this-week/tw-w04-b6.jpg",
+                      "alt": "A confident professional standing outdoors",
                       "h": "Personally done",
                       "p": [
                             "By Rajneesh. Not a programme that scales by copying."
@@ -251,7 +271,8 @@
                 "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "A bright open office with large windows"
     },
     {
           "name": "Consciousness & Clarity",
@@ -259,7 +280,7 @@
           "title": "The problem you keep trying to fix",
           "title2": "is not the problem.",
           "lede": "Underneath every repeating pattern is a belief that was formed before you knew it was being formed. The work is to find it. Once it is seen clearly, it no longer needs to run the room.",
-          "heroImg": "images/this-week/tw-consciousness-clarity.jpg",
+          "heroImg": "images/this-week/tw-w05-hero.jpg",
           "mirror": [
                 "Something keeps happening that you cannot explain by trying harder.",
                 "A ceiling you cannot seem to break through.",
@@ -268,42 +289,48 @@
           "teaser": "The problem you keep trying to fix is not the problem.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-our-work-proof-gmr.jpg",
+                      "img": "images/this-week/tw-w05-b1.jpg",
+                      "alt": "Sunlight through green branches",
                       "h": "The pattern was the signal",
                       "p": [
                             "A person who understands the belief underneath their repeating pattern does not need to manage the pattern anymore. The pattern was never the problem. It was the signal."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-home-hero.jpg",
+                      "img": "images/this-week/tw-w05-b2.jpg",
+                      "alt": "An old brass compass on a map",
                       "h": "The driver and the wheel",
                       "p": [
                             "The conscious mind steers. The unconscious mind drives. Changing the intention without changing the belief produces effort without movement."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-creative-clay-hands.jpg",
+                      "img": "images/this-week/tw-w05-b3.jpg",
+                      "alt": "Pebbles under clear water",
                       "h": "One level deeper",
                       "p": [
                             "The conversation does not stay at the level of the symptom. It moves to the belief underneath – gently, specifically, and without judgment about why the belief was formed."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-home-track-individual.jpg",
+                      "img": "images/this-week/tw-w05-b4.jpg",
+                      "alt": "Stone steps leading upward",
                       "h": "The fear was never the wall",
                       "p": [
                             "The energy is not the problem. The direction is. And direction changes when the belief underneath it is understood."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-org-health-canopy.jpg",
+                      "img": "images/this-week/tw-w05-b5.jpg",
+                      "alt": "A sunlit room with plants",
                       "h": "Who it is for",
                       "p": [
                             "Anyone whose inner life is not keeping pace with their outer one. The work does not require a crisis to begin."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-services-wellness-plate.jpg",
+                      "img": "images/this-week/tw-w05-b6.jpg",
+                      "alt": "Sunlight through white curtains",
                       "h": "When you are ready",
                       "p": [
                             "There are no tests, no questionnaires, no exercises to complete between sessions. The work is done entirely through conversation."
@@ -320,7 +347,8 @@
                 "img": "images/this-week/tw-blog-ego-accept-not-eliminate-hero.jpg",
                 "text": "Why ego is structural, not a flaw to overcome – and why elimination is itself an ego project."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "A still blue lake at dawn"
     },
     {
           "name": "Personality Profiling",
@@ -338,7 +366,8 @@
           "teaser": "What a person cannot say about themselves is already written in what they have said.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-pp-1.jpg",
+                      "img": "images/this-week/tw-w06-b1.jpg",
+                      "alt": "Old airmail envelopes",
                       "h": "Already written",
                       "p": [
                             "Every person has been writing their own profile for years."
@@ -346,6 +375,7 @@
                 },
                 {
                       "img": "images/this-week/tw-pp-2.jpg",
+                      "alt": "A fountain pen resting on handwritten paper",
                       "h": "Not a test",
                       "p": [
                             "The person does not sit anything. The reading is done on what they have already left in the world."
@@ -353,6 +383,7 @@
                 },
                 {
                       "img": "images/this-week/tw-pp-3.jpg",
+                      "alt": "An old folded letter with handwriting",
                       "h": "Identify",
                       "p": [
                             "What do they return to, what do they avoid, where do the words soften or sharpen."
@@ -360,6 +391,7 @@
                 },
                 {
                       "img": "images/this-week/tw-pp-4.jpg",
+                      "alt": "A person writing in a notebook",
                       "h": "Connect",
                       "p": [
                             "Patterns alone suggest. Patterns in relation to each other diagnose."
@@ -367,6 +399,7 @@
                 },
                 {
                       "img": "images/this-week/tw-pp-5.jpg",
+                      "alt": "An open handwritten journal",
                       "h": "Make them talk",
                       "p": [
                             "A profile the person recognises on first reading and cannot put down on the second."
@@ -374,6 +407,7 @@
                 },
                 {
                       "img": "images/this-week/tw-pp-6.jpg",
+                      "alt": "An old handwritten letter",
                       "h": "Not for AI",
                       "p": [
                             "AI can polish words. It cannot give shape to the journey behind them."
@@ -386,7 +420,8 @@
                 "img": "images/blog-ego-accept-not-eliminate/blog-ego-accept-not-eliminate-hero.jpg",
                 "text": "Why ego is structural, not a flaw to overcome – and why elimination is itself an ego project."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Handwritten text with shadows across the page"
     },
     {
           "name": "Child Counselling",
@@ -394,7 +429,7 @@
           "title": "Your child is not the problem.",
           "title2": "Your child is carrying something.",
           "lede": "What schools call laziness is often suppressed fear. What parents call stubbornness is often pain that has no name yet.",
-          "heroImg": "images/this-week/tw-for-children.jpg",
+          "heroImg": "images/this-week/tw-w07-hero.jpg",
           "mirror": [
                 "A child who is no longer themselves.",
                 "Effort and tutoring go in and the result does not move.",
@@ -403,42 +438,48 @@
           "teaser": "Your child is not the problem. Your child is carrying something.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-children-band.jpg",
+                      "img": "images/this-week/tw-w07-b1.jpg",
+                      "alt": "A child reading a book on a bed",
                       "h": "Carrying, not failing",
                       "p": [
                             "A child who is restless, withdrawn, or struggling at school is responding – accurately – to something they do not yet have the language for."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-children-next-chapter.jpg",
+                      "img": "images/this-week/tw-w07-b2.jpg",
+                      "alt": "Colourful puzzle pieces painted on wood",
                       "h": "Six patterns, one source",
                       "p": [
                             "Addictions and bad habits, persistent subject weakness, fear of speaking, inability to concentrate, a talent not yet landing, a child who is no longer themselves."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-contexts-children.jpg",
+                      "img": "images/this-week/tw-w07-b3.jpg",
+                      "alt": "An open book by a sunny window",
                       "h": "The block is not academic",
                       "p": [
                             "Once the underlying conflict is cleared, the intelligence the child already had becomes accessible again."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-meditation-who.jpg",
+                      "img": "images/this-week/tw-w07-b4.jpg",
+                      "alt": "Three girls sitting together on the grass",
                       "h": "The child is freed, not changed",
                       "p": [
                             "The child is not changed. The child is freed to be who they already are."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-our-work-proof-individual.jpg",
+                      "img": "images/this-week/tw-w07-b5.jpg",
+                      "alt": "A parent and child holding hands",
                       "h": "A note for parents",
                       "p": [
                             "You are not the problem. Your child is not the problem. Something is being held that has not yet been heard."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-seedling.jpg",
+                      "img": "images/this-week/tw-w07-b6.jpg",
+                      "alt": "Yellow flowers in soft sunlight",
                       "h": "When you are ready",
                       "p": [
                             "The first meeting is with the parent. The second is with the child. It costs nothing to begin."
@@ -455,7 +496,8 @@
                 "img": "images/this-week/tw-blog-being-busy-the-real-story-hero.jpg",
                 "text": "The difference between being busy and being productive – why activity without direction creates the illusion of progress."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Children playing in a circle on a green lawn"
     },
     {
           "name": "Corporate Programmes",
@@ -463,7 +505,7 @@
           "title": "When leaders are promoted,",
           "title2": "the real work is invisible.",
           "lede": "Technical excellence earns the promotion. What happens inside the leader decides whether they lead. A twelve-week programme for newly promoted leaders, built on personality profiling, group work and one-to-one coaching.",
-          "heroImg": "images/executive-golden-strategy-meeting.jpg",
+          "heroImg": "images/this-week/tw-w08-hero.jpg",
           "mirror": [
                 "Your best performer is struggling as a leader.",
                 "Promoted for the wrong reason.",
@@ -473,42 +515,48 @@
           "teaser": "When leaders are promoted, the real work is invisible.",
           "boxes": [
                 {
-                      "img": "images/executive-golden-strategy-meeting.jpg",
+                      "img": "images/this-week/tw-w08-b1.jpg",
+                      "alt": "Colleagues looking at a laptop together",
                       "h": "The wrong reason",
                       "p": [
                             "Performance does not predict leadership."
                       ]
                 },
                 {
-                      "img": "images/premium-golden-boardroom.jpg",
+                      "img": "images/this-week/tw-w08-b2.jpg",
+                      "alt": "Sunlight and shadow on a plant by a wall",
                       "h": "Invisible blocks",
                       "p": [
                             "Fear of exposure, trouble trusting, over-control. None of it shows in a review."
                       ]
                 },
                 {
-                      "img": "images/real-leadership-meeting.jpg",
+                      "img": "images/this-week/tw-w08-b3.jpg",
+                      "alt": "A wall covered in colourful notes",
                       "h": "Not training",
                       "p": [
                             "Frameworks teach. A blocked leader absorbs them and changes nothing."
                       ]
                 },
                 {
-                      "img": "images/founded-meculs-team.jpg",
+                      "img": "images/this-week/tw-w08-b4.jpg",
+                      "alt": "Colleagues talking at a bright table",
                       "h": "The outsider",
                       "p": [
                             "Your own HR cannot tell a new DGM their style is built on fear. A coach can."
                       ]
                 },
                 {
-                      "img": "images/integrated-methodology-simulation.webp",
+                      "img": "images/this-week/tw-w08-b5.jpg",
+                      "alt": "A monthly planner and pens",
                       "h": "Twelve weeks",
                       "p": [
                             "Profiling and baseline, application and practice, assessment and report."
                       ]
                 },
                 {
-                      "img": "images/insight-to-action-decisive.jpg",
+                      "img": "images/this-week/tw-w08-b6.jpg",
+                      "alt": "Charts on a laptop screen",
                       "h": "Measured shift",
                       "p": [
                             "Behaviour measured against baseline, with a final report to the organisation."
@@ -521,7 +569,8 @@
                 "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "A team gathered around a laptop"
     },
     {
           "name": "Addiction Freedom",
@@ -529,7 +578,7 @@
           "title": "The addiction is not the problem.",
           "title2": "It is the answer.",
           "lede": "Underneath every addiction – to any substance, behaviour, or excess – is something the heart truly wants and has not been able to reach.",
-          "heroImg": "images/this-week/tw-meditation-close.jpg",
+          "heroImg": "images/this-week/tw-w09-hero.jpg",
           "mirror": [
                 "You know the cost, and you still reach for it.",
                 "The relief lasts minutes.",
@@ -538,42 +587,48 @@
           "teaser": "The addiction is not the problem. It is the answer.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-blog-what-do-we-stay-alive-for-hero.jpg",
+                      "img": "images/this-week/tw-w09-b1.jpg",
+                      "alt": "Soft light through a window",
                       "h": "An escape, not a weakness",
                       "p": [
                             "They are not ignorant of the cost. They are managing a hurt that is more present to them than the cost is."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-services-wellness-plate.jpg",
+                      "img": "images/this-week/tw-w09-b2.jpg",
+                      "alt": "A desk with coffee and a notebook",
                       "h": "Not only substances",
                       "p": [
                             "Shopping, screens, overwork, approval. The substance changes. The structure is the same: something done in excess to avoid feeling something unfelt."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-begin-conversation-whatsapp.jpg",
+                      "img": "images/this-week/tw-w09-b3.jpg",
+                      "alt": "Two women talking in a bright office",
                       "h": "Conversation",
                       "p": [
                             "Finding what the heart truly wants. The want, when found and named, changes the relationship to the escape entirely."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-meditation-depth.jpg",
+                      "img": "images/this-week/tw-w09-b4.jpg",
+                      "alt": "A woman reading by a sunny window",
                       "h": "Meditation",
                       "p": [
                             "The fear of the feeling is usually larger than the feeling itself. Meditation builds the capacity to be present to the inner life without needing to flee it."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-home-track-individual.jpg",
+                      "img": "images/this-week/tw-w09-b5.jpg",
+                      "alt": "Two people walking through a golden field",
                       "h": "The person does not need to be stronger",
                       "p": [
                             "Willpower applied to an addiction whose root is an unfulfilled want is like holding a door closed against pressure from the other side."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-begin-conversation-hero.jpg",
+                      "img": "images/this-week/tw-w09-b6.jpg",
+                      "alt": "Sunbeams through a forest",
                       "h": "When you are ready",
                       "p": [
                             "The escape was never the enemy. It was the only door the person could find. This work finds another one."
@@ -590,7 +645,8 @@
                 "img": "images/this-week/tw-meditation-lone-tree.jpg",
                 "text": "The quiet war between stated values and actual choices – the specific restlessness most senior leaders carry but rarely name."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Sunrise over a calm sea"
     },
     {
           "name": "Organisational Health",
@@ -598,7 +654,7 @@
           "title": "The third CHRO has just resigned.",
           "title2": "The problem is still here.",
           "lede": "When one leader changes and nothing else does, the leader was never the problem. The system was. This work reads the patterns in the room and changes them.",
-          "heroImg": "images/organisational-health-consulting/org-health-ancient-tree.jpg",
+          "heroImg": "images/this-week/tw-w10-hero.jpg",
           "mirror": [
                 "The same problem under a different name.",
                 "Leaders replaced, nothing changed.",
@@ -608,42 +664,48 @@
           "teaser": "The third CHRO has just resigned. The problem is still here.",
           "boxes": [
                 {
-                      "img": "images/organisational-health-consulting/org-health-ancient-tree.jpg",
+                      "img": "images/this-week/tw-w10-b1.jpg",
+                      "alt": "People working in a bright open office",
                       "h": "The faces change",
                       "p": [
                             "The pattern at the operating layer does not."
                       ]
                 },
                 {
-                      "img": "images/organisational-health-consulting/org-health-canopy.jpg",
+                      "img": "images/this-week/tw-w10-b2.jpg",
+                      "alt": "A team in a bright meeting room",
                       "h": "The room, not the leader",
                       "p": [
                             "Who speaks, who defers, what gets agreed and quietly dropped."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-org-1.jpg",
+                      "img": "images/this-week/tw-w10-b3.jpg",
+                      "alt": "A tall tree seen from below",
                       "h": "Patterns have sources",
                       "p": [
                             "The personalities in the leadership layer and the incentives built around them."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-org-2.jpg",
+                      "img": "images/this-week/tw-w10-b4.jpg",
+                      "alt": "A team working around a long table",
                       "h": "Decision architecture",
                       "p": [
                             "Who actually decides, at what level, with what information. Not the org chart."
                       ]
                 },
                 {
-                      "img": "images/premium-golden-boardroom.jpg",
+                      "img": "images/this-week/tw-w10-b5.jpg",
+                      "alt": "Stacked stones in warm light",
                       "h": "Leadership coherence",
                       "p": [
                             "Who is aligned, who is in conflict, and the named source of each conflict."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-seedling.jpg",
+                      "img": "images/this-week/tw-w10-b6.jpg",
+                      "alt": "A young leaf in the sun",
                       "h": "Ninety days",
                       "p": [
                             "A change plan that can be tested, not a three-year roadmap."
@@ -656,7 +718,8 @@
                 "img": "images/blog-why-industry-is-trapped/blog-why-industry-is-trapped-hero.jpg",
                 "text": "Why industries fail not from lack of vision but because vision is subordinated to profitability and ego protection."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Looking up a tall tree into the sun"
     },
     {
           "name": "Meditation as Medicine",
@@ -664,7 +727,7 @@
           "title": "Meditation",
           "title2": "as medicine.",
           "lede": "A quiet daily practice with real therapeutic effect, taught one to one by Rajneesh. Considerable relief, with consistent practice, in depression, anxiety, chronic pain, addiction, and long-held emotional patterns.",
-          "heroImg": "images/this-week/tw-close-misty-mountains.jpg",
+          "heroImg": "images/this-week/tw-w11-hero.jpg",
           "mirror": [
                 "Persistent low mood, an unnamed heaviness.",
                 "Chronic low-grade anxiety with no clear cause.",
@@ -673,42 +736,48 @@
           "teaser": "Most meditation works with the surface. This works with what the surface is covering.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-close-still-water.jpg",
+                      "img": "images/this-week/tw-w11-b1.jpg",
+                      "alt": "A calm blue sea and sky",
                       "h": "Beneath the surface",
                       "p": [
                             "Most meditation works with the surface. This works with what the surface is covering."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-blog-a-peaceful-life-is-a-reality-hero.jpg",
+                      "img": "images/this-week/tw-w11-b2.jpg",
+                      "alt": "White daisies in soft light",
                       "h": "It is not relaxation",
                       "p": [
                             "It is not relaxation. It is not mindfulness. It is a different practice, with a different effect."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-org-health-canopy.jpg",
+                      "img": "images/this-week/tw-w11-b3.jpg",
+                      "alt": "Pine trees reflected in a lake at sunset",
                       "h": "The source, not the symptom",
                       "p": [
                             "Working at the level of the signal moves the signal around. Working at the level of the source dissolves the signal entirely."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-org-health-ancient-tree.jpg",
+                      "img": "images/this-week/tw-w11-b4.jpg",
+                      "alt": "Sunlight over a golden grass field and a quiet hill",
                       "h": "Relief that lasts",
                       "p": [
                             "A relaxation technique gives an hour of calm. With consistent daily work, the underlying material is cleared."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-blog-what-do-we-stay-alive-for-related-2.jpg",
+                      "img": "images/this-week/tw-w11-b5.jpg",
+                      "alt": "Green leaves with soft light",
                       "h": "Where people find relief",
                       "p": [
                             "Depression, anxiety, chronic pain, addiction, anger and reactivity, long-held emotional weather. This is what has been observed, not a clinical promise."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-why-meculs-photo-break.jpg",
+                      "img": "images/this-week/tw-w11-b6.jpg",
+                      "alt": "Warm light through lace curtains",
                       "h": "When you are ready",
                       "p": [
                             "It is taught one to one, from where you are, adjusted to what you actually do with it each day."
@@ -725,7 +794,8 @@
                 "img": "images/this-week/tw-blog-a-peaceful-life-is-a-reality-hero.jpg",
                 "text": "Why peace is not the absence of conflict but structural coherence under pressure – and how to build it."
           },
-          "credit": ""
+          "credit": "",
+          "heroAlt": "A green hill under a blue sky"
     },
     {
           "name": "Executive Search",
@@ -743,7 +813,8 @@
           "teaser": "The shortlist is not a long list with a number attached.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-es-1.jpg",
+                      "img": "images/this-week/tw-w12-b1.jpg",
+                      "alt": "A meeting around a long table with large windows",
                       "h": "Five, not fifteen",
                       "p": [
                             "Industry shortlists run ten to fifteen names. Most are sourced, not evaluated."
@@ -751,6 +822,7 @@
                 },
                 {
                       "img": "images/this-week/tw-es-2.jpg",
+                      "alt": "Two men shaking hands in an office",
                       "h": "1 : 5",
                       "p": [
                             "For every five names submitted, one is hired."
@@ -758,13 +830,15 @@
                 },
                 {
                       "img": "images/this-week/tw-es-3.jpg",
+                      "alt": "The New York skyline at dusk",
                       "h": "300+",
                       "p": [
                             "Strategic placements across India and Dubai."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-es-4.jpg",
+                      "img": "images/this-week/tw-w12-b4.jpg",
+                      "alt": "City towers under a blue sky",
                       "h": "Read before submitted",
                       "p": [
                             "At senior level, a personality reading happens before the name goes to you."
@@ -772,6 +846,7 @@
                 },
                 {
                       "img": "images/this-week/tw-es-5.jpg",
+                      "alt": "A man writing on paper at a desk",
                       "h": "Same-day CVs",
                       "p": [
                             "Speed without turning a person into a keyword match."
@@ -779,13 +854,15 @@
                 },
                 {
                       "img": "images/this-week/tw-es-6.jpg",
+                      "alt": "A bright meeting room with a round table",
                       "h": "Fit, not a CV match",
                       "p": [
                             "The same profiling lens used in coaching."
                       ]
                 }
           ],
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Two people shaking hands at a business meeting"
     },
     {
           "name": "HR Analytics",
@@ -793,7 +870,7 @@
           "title": "Most sector data tells you what already happened.",
           "title2": "This one tells you what to do next.",
           "lede": "SIOS, the Sector Intelligence Operating System, is an instrument built to produce decisions, not reports. Built for The Boston Consulting Group, then built further.",
-          "heroImg": "images/service-hr-analytics/service-hr-analytics-instrument.jpg",
+          "heroImg": "images/this-week/tw-w13-hero.jpg",
           "mirror": [
                 "A benchmark report read once, filed forever.",
                 "Third quartile, and no idea why.",
@@ -803,14 +880,16 @@
           "teaser": "Sector data that arrives as a report and sits there.",
           "boxes": [
                 {
-                      "img": "images/service-hr-analytics/service-hr-analytics-instrument.jpg",
+                      "img": "images/this-week/tw-w13-b1.jpg",
+                      "alt": "A laptop and notes on a white table",
                       "h": "Report vs system",
                       "p": [
                             "A report is read once. A system is used."
                       ]
                 },
                 {
-                      "img": "images/service-hr-analytics/service-hr-analytics-sector.jpg",
+                      "img": "images/this-week/tw-w13-b2.jpg",
+                      "alt": "A laptop and coffee on a light desk",
                       "h": "So what?",
                       "p": [
                             "Every output is held against that question. If it is not a decision, it is not finished."
@@ -818,13 +897,15 @@
                 },
                 {
                       "img": "images/this-week/tw-hra-1.jpg",
+                      "alt": "A laptop showing a dashboard",
                       "h": "One source of truth",
                       "p": [
                             "No hardcoded numbers. Every view comes from one master database."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-hra-2.jpg",
+                      "img": "images/this-week/tw-w13-b4.jpg",
+                      "alt": "A compass on a map",
                       "h": "22 KPI views",
                       "p": [
                             "Nine compensation levels. IT, green energy and mobility."
@@ -832,6 +913,7 @@
                 },
                 {
                       "img": "images/this-week/tw-hra-3.jpg",
+                      "alt": "City buildings at sunset",
                       "h": "Built for BCG",
                       "p": [
                             "An external brief that went beyond the brief."
@@ -839,13 +921,15 @@
                 },
                 {
                       "img": "images/this-week/tw-hra-4.jpg",
+                      "alt": "A pressure gauge in a bright room",
                       "h": "Board-grade",
                       "p": [
                             "Translating HR data into what a board can decide on."
                       ]
                 }
           ],
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Hands typing on a laptop with charts"
     },
     {
           "name": "Data Science & Analytics",
@@ -853,7 +937,7 @@
           "title": "Data is only worth what",
           "title2": "the person holding it decides to do.",
           "lede": "From sector benchmarking to farmer tools, mutual funds to investment returns, one standard runs through all of it: the decision the data enables. Six live projects.",
-          "heroImg": "images/this-week/tw-ds-1.jpg",
+          "heroImg": "images/this-week/tw-w14-hero.jpg",
           "mirror": [
                 "Plenty of reports, no decisions.",
                 "A dashboard nobody opens twice.",
@@ -863,7 +947,8 @@
           "teaser": "Too much data, not enough clarity.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-ds-1.jpg",
+                      "img": "images/this-week/tw-w14-b1.jpg",
+                      "alt": "A farmer in a green field",
                       "h": "The question",
                       "p": [
                             "Not what the data shows. What will the person do differently because of it."
@@ -871,6 +956,7 @@
                 },
                 {
                       "img": "images/this-week/tw-ds-2.jpg",
+                      "alt": "A wheat field at sunrise",
                       "h": "Backward from the decision",
                       "p": [
                             "Data architecture, tool and output are built from the answer."
@@ -878,13 +964,15 @@
                 },
                 {
                       "img": "images/this-week/tw-ds-3.jpg",
+                      "alt": "A notebook on a wooden table",
                       "h": "SIOS",
                       "p": [
                             "22 KPI views, nine compensation levels. Built for BCG, extended into green energy."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-ds-4.jpg",
+                      "img": "images/this-week/tw-w14-b4.jpg",
+                      "alt": "Harvested fields in warm light",
                       "h": "Seedball",
                       "p": [
                             "A full market tool and report for an emerging agricultural product."
@@ -892,20 +980,23 @@
                 },
                 {
                       "img": "images/this-week/tw-ds-5.jpg",
+                      "alt": "A river winding through a green valley",
                       "h": "GauVansh",
                       "p": [
                             "A farmer operating system that works on a basic phone in a field."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-ds-6.jpg",
+                      "img": "images/this-week/tw-w14-b6.jpg",
+                      "alt": "A web analytics chart on a screen",
                       "h": "India MF Engine",
                       "p": [
                             "2,000+ mutual funds tracked, allocation intelligence without a broker in the room."
                       ]
                 }
           ],
-          "credit": ""
+          "credit": "",
+          "heroAlt": "A golden field in morning haze"
     },
     {
           "name": "Market Intelligence",
@@ -913,7 +1004,7 @@
           "title": "By the time the market tells you,",
           "title2": "it is too late to move first.",
           "lede": "Intelligence that produces a decision before the window closes, not a report that arrives after it. Sold alone or as the answer layer of a data science project.",
-          "heroImg": "images/this-week/tw-mi-1.jpg",
+          "heroImg": "images/this-week/tw-w15-hero.jpg",
           "mirror": [
                 "You heard about it after your competitor did.",
                 "A market report that arrived too late.",
@@ -923,21 +1014,24 @@
           "teaser": "By the time the market tells you, it is too late to move first.",
           "boxes": [
                 {
-                      "img": "images/this-week/tw-mi-1.jpg",
+                      "img": "images/this-week/tw-w15-b1.jpg",
+                      "alt": "A hand holding a compass at sunset",
                       "h": "The window is the work",
                       "p": [
                             "A decision made before the window closes."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-mi-2.jpg",
+                      "img": "images/this-week/tw-w15-b2.jpg",
+                      "alt": "A wooden chess board",
                       "h": "Sector",
                       "p": [
                             "Where the sector is going before it has announced it."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-mi-3.jpg",
+                      "img": "images/this-week/tw-w15-b3.jpg",
+                      "alt": "A modern glass office building against a pale sky",
                       "h": "Company",
                       "p": [
                             "A reading of one company before you hire from it, buy it or compete with it."
@@ -945,6 +1039,7 @@
                 },
                 {
                       "img": "images/this-week/tw-mi-4.jpg",
+                      "alt": "A pile of old clocks",
                       "h": "Market entry",
                       "p": [
                             "Whether to enter, when, and with what."
@@ -952,22 +1047,26 @@
                 },
                 {
                       "img": "images/this-week/tw-mi-5.jpg",
+                      "alt": "A bridge tower above the clouds",
                       "h": "Investment",
                       "p": [
                             "The real return, the real risk and the question the investment is asking."
                       ]
                 },
                 {
-                      "img": "images/this-week/tw-mi-6.jpg",
+                      "img": "images/this-week/tw-w15-b6.jpg",
+                      "alt": "A city skyline across the water",
                       "h": "Same day",
                       "p": [
                             "A decision you can act on the day you receive it."
                       ]
                 }
           ],
-          "credit": ""
+          "credit": "",
+          "heroAlt": "Boats on calm water at dusk"
     }
   ];
+;
 
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   function fmt(d) { return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
@@ -991,7 +1090,7 @@
   t.appendChild(el('span', '', svc.title)); t.appendChild(el('span', 'tw-gold', svc.title2));
   $('twLede').textContent = svc.lede;
   var full = $('twFull'); full.textContent = 'Read the full page on ' + svc.name + ' →'; full.setAttribute('href', svc.page);
-  if (svc.heroImg) { $('twHeroBg').style.backgroundImage = 'url("' + svc.heroImg + '")'; }
+  if (svc.heroImg) { var hb = $('twHeroBg'); hb.style.backgroundImage = 'url("' + svc.heroImg + '")'; if (svc.heroAlt) { hb.setAttribute('role', 'img'); hb.setAttribute('aria-label', svc.heroAlt); } }
 
   /* "Does any of this sound familiar?" - quiet recognition lines */
   if (svc.mirror) {
@@ -1007,7 +1106,7 @@
     var card = el('article', 'tw-card');
     var bg = el('div', 'tw-bg');
     var img = document.createElement('img');
-    img.src = b.img; img.alt = ''; img.loading = i < 3 ? 'eager' : 'lazy'; img.width = 800; img.height = 1000;
+    img.src = b.img; img.alt = b.alt || ''; img.loading = i < 3 ? 'eager' : 'lazy'; img.width = 800; img.height = 1000;
     bg.appendChild(img);
     card.appendChild(bg);
     card.appendChild(el('div', 'tw-overlay'));

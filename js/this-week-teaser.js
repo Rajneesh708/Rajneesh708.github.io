@@ -7,20 +7,20 @@
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   var WEEKS = [
     { name: 'Mind Wellness', t1: 'The mind does not need to be fixed.', t2: 'It needs to be heard.', img: 'images/service-mind-wellness/tw-bright-lake.jpg', alt: 'A calm mountain lake with a clear reflection' },
-    { name: '360° Pulse Rate', t1: 'The same mistake, made again.', t2: 'The pattern is not in the training.', img: 'images/360-pulse-rate/360-pulse-rate-pressure.jpg', alt: 'An empty boardroom with chairs around a long table' },
-    { name: 'Counselling', t1: 'Sometimes a person is not broken.', t2: 'They are in pieces.', img: 'images/this-week/tw-meditation-lone-tree.jpg', alt: 'A lone tree against a warm sunrise sky' },
-    { name: 'Executive Coaching (Bespoke)', t1: 'Leadership quality', t2: 'is a business risk.', img: 'images/bespoke-coaching/bespoke-coaching-isolation.jpg', alt: 'A desk and chair lit by a single lamp in a dark room' },
-    { name: 'Consciousness & Clarity', t1: 'The problem you keep trying to fix', t2: 'is not the problem.', img: 'images/this-week/tw-consciousness-clarity.jpg', alt: 'A snow mountain reflected in still water' },
-    { name: 'Personality Profiling', t1: 'What a person cannot say about themselves', t2: 'is already written in what they have said.', img: 'images/this-week/tw-pp-1.jpg', alt: 'Handwriting on paper' },
-    { name: 'Child Counselling', t1: 'Your child is not the problem.', t2: 'Your child is carrying something.', img: 'images/this-week/tw-for-children.jpg', alt: 'Dandelions in a sunlit meadow' },
-    { name: 'Corporate Programmes', t1: 'When leaders are promoted,', t2: 'the real work is invisible.', img: 'images/executive-golden-strategy-meeting.jpg', alt: 'A team around a table looking at sticky notes on a wall' },
-    { name: 'Addiction Freedom', t1: 'The addiction is not the problem.', t2: 'It is the answer.', img: 'images/this-week/tw-meditation-close.jpg', alt: 'A person sitting quietly in the mountains at sunrise' },
-    { name: 'Organisational Health', t1: 'The third CHRO has just resigned.', t2: 'The problem is still here.', img: 'images/organisational-health-consulting/org-health-ancient-tree.jpg', alt: 'Sunlight through an old moss-covered tree' },
-    { name: 'Meditation as Medicine', t1: 'Meditation', t2: 'as medicine.', img: 'images/this-week/tw-close-misty-mountains.jpg', alt: 'Soft morning light over distant mountains' },
+    { name: '360° Pulse Rate', t1: 'The same mistake, made again.', t2: 'The pattern is not in the training.', img: 'images/this-week/tw-w02-hero.jpg', alt: 'Quiet glass meeting room in bright daylight' },
+    { name: 'Counselling', t1: 'Sometimes a person is not broken.', t2: 'They are in pieces.', img: 'images/this-week/tw-w03-hero.jpg', alt: 'A sunlit path through trees' },
+    { name: 'Executive Coaching (Bespoke)', t1: 'Leadership quality', t2: 'is a business risk.', img: 'images/this-week/tw-w04-hero.jpg', alt: 'A bright open office with large windows' },
+    { name: 'Consciousness & Clarity', t1: 'The problem you keep trying to fix', t2: 'is not the problem.', img: 'images/this-week/tw-w05-hero.jpg', alt: 'A still blue lake at dawn' },
+    { name: 'Personality Profiling', t1: 'What a person cannot say about themselves', t2: 'is already written in what they have said.', img: 'images/this-week/tw-pp-1.jpg', alt: 'Handwritten text with shadows across the page' },
+    { name: 'Child Counselling', t1: 'Your child is not the problem.', t2: 'Your child is carrying something.', img: 'images/this-week/tw-w07-hero.jpg', alt: 'Children playing in a circle on a green lawn' },
+    { name: 'Corporate Programmes', t1: 'When leaders are promoted,', t2: 'the real work is invisible.', img: 'images/this-week/tw-w08-hero.jpg', alt: 'A team gathered around a laptop' },
+    { name: 'Addiction Freedom', t1: 'The addiction is not the problem.', t2: 'It is the answer.', img: 'images/this-week/tw-w09-hero.jpg', alt: 'Sunrise over a calm sea' },
+    { name: 'Organisational Health', t1: 'The third CHRO has just resigned.', t2: 'The problem is still here.', img: 'images/this-week/tw-w10-hero.jpg', alt: 'Looking up a tall tree into the sun' },
+    { name: 'Meditation as Medicine', t1: 'Meditation', t2: 'as medicine.', img: 'images/this-week/tw-w11-hero.jpg', alt: 'A green hill under a blue sky' },
     { name: 'Executive Search', t1: 'The shortlist is not', t2: 'a long list with a number attached.', img: 'images/this-week/tw-es-1.jpg', alt: 'Two people shaking hands at a business meeting' },
-    { name: 'HR Analytics', t1: 'Most sector data tells you what already happened.', t2: 'This one tells you what to do next.', img: 'images/service-hr-analytics/service-hr-analytics-instrument.jpg', alt: 'An instrument dial' },
-    { name: 'Data Science & Analytics', t1: 'Data is only worth what', t2: 'the person holding it decides to do.', img: 'images/this-week/tw-ds-2.jpg', alt: 'A wheat field at sunrise' },
-    { name: 'Market Intelligence', t1: 'By the time the market tells you,', t2: 'it is too late to move first.', img: 'images/this-week/tw-mi-1.jpg', alt: 'A harbour at dusk with still water' }
+    { name: 'HR Analytics', t1: 'Most sector data tells you what already happened.', t2: 'This one tells you what to do next.', img: 'images/this-week/tw-w13-hero.jpg', alt: 'Hands typing on a laptop with charts' },
+    { name: 'Data Science & Analytics', t1: 'Data is only worth what', t2: 'the person holding it decides to do.', img: 'images/this-week/tw-w14-hero.jpg', alt: 'A golden field in morning haze' },
+    { name: 'Market Intelligence', t1: 'By the time the market tells you,', t2: 'it is too late to move first.', img: 'images/this-week/tw-w15-hero.jpg', alt: 'Boats on calm water at dusk' }
   ];
   var weeks = Math.max(0, Math.floor((new Date() - START) / WEEK_MS));
   var wi = weeks % WEEKS.length;
