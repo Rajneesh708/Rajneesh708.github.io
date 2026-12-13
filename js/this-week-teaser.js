@@ -17,7 +17,7 @@
     { name: 'Addiction Freedom', t1: 'The addiction is not the problem.', t2: 'It is the answer.', img: 'images/this-week/tw-meditation-close.jpg', alt: 'A person sitting quietly in the mountains at sunrise' },
     { name: 'Organisational Health', t1: 'The third CHRO has just resigned.', t2: 'The problem is still here.', img: 'images/organisational-health-consulting/org-health-ancient-tree.jpg', alt: 'Sunlight through an old moss-covered tree' },
     { name: 'Meditation as Medicine', t1: 'Meditation', t2: 'as medicine.', img: 'images/this-week/tw-close-misty-mountains.jpg', alt: 'Soft morning light over distant mountains' },
-    { name: 'Executive Search', t1: 'The shortlist is not', t2: 'a long list with a number attached.', img: 'images/this-week/tw-es-1.jpg', alt: 'Two men shaking hands across a table' },
+    { name: 'Executive Search', t1: 'The shortlist is not', t2: 'a long list with a number attached.', img: 'images/this-week/tw-es-1.jpg', alt: 'Two people shaking hands at a business meeting' },
     { name: 'HR Analytics', t1: 'Most sector data tells you what already happened.', t2: 'This one tells you what to do next.', img: 'images/service-hr-analytics/service-hr-analytics-instrument.jpg', alt: 'An instrument dial' },
     { name: 'Data Science & Analytics', t1: 'Data is only worth what', t2: 'the person holding it decides to do.', img: 'images/this-week/tw-ds-2.jpg', alt: 'A wheat field at sunrise' },
     { name: 'Market Intelligence', t1: 'By the time the market tells you,', t2: 'it is too late to move first.', img: 'images/this-week/tw-mi-1.jpg', alt: 'A harbour at dusk with still water' }
