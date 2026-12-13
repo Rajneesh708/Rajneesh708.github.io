@@ -60,6 +60,9 @@ body{margin:0;background:var(--tw-ink);color:var(--tw-text);font-family:var(--tw
 .tw-mirror-lines{display:grid}
 .tw-mirror-line{grid-area:1/1;margin:0;font-family:var(--tw-serif);font-style:italic;font-size:clamp(1.45rem,3.2vw,2rem);line-height:1.35;color:#fff;opacity:0;animation:twFade 12s infinite}
 @keyframes twFade{0%{opacity:0;transform:translateY(6px)}6%{opacity:1;transform:none}30%{opacity:1}36%{opacity:0}100%{opacity:0}}
+/* four lines: a 16s cycle, so each line gets its own 4s turn and none overlap */
+.tw-mirror-lines--4 .tw-mirror-line{animation-name:twFade4;animation-duration:16s}
+@keyframes twFade4{0%{opacity:0;transform:translateY(6px)}2%{opacity:1;transform:none}21%{opacity:1}24%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.tw-mirror-lines{display:block}.tw-mirror-line{animation:none;opacity:1;margin:0 0 0.4rem;font-size:1.4rem}}
 /* READ THIS WEEK: a light band on the dark page, so it stands out. Dark text on light, as on the rest of the site. */
 .tw-readband{position:relative;background:#faf7f0;padding:4rem 6vw;border-top:3px solid var(--tw-gold);border-bottom:3px solid var(--tw-gold)}

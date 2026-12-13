@@ -997,7 +997,7 @@
   if (svc.mirror) {
     var m = $('twMirror');
     m.appendChild(el('p', 'tw-mirror-q', 'Does any of this sound familiar?'));
-    var lines = el('div', 'tw-mirror-lines');
+    var lines = el('div', 'tw-mirror-lines' + (svc.mirror.length === 4 ? ' tw-mirror-lines--4' : ''));
     svc.mirror.forEach(function (l, i) { var p = el('p', 'tw-mirror-line', l); p.style.animationDelay = (i * 4) + 's'; lines.appendChild(p); });
     m.appendChild(lines);
   }
