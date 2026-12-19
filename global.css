@@ -1174,10 +1174,11 @@ a.mc-enq-btn--lg {
 }
 /* Tighter on smaller laptops so the full menu still fits */
 @media (min-width: 900px) and (max-width: 1499px) {
-  .gh-nav { gap: 0.9rem; }
-  .gh-nav > li > a { font-size: 0.72rem; letter-spacing: 0.03em; }
+  .gh-nav { gap: 0.5rem; }
+  .gh-nav > li > a { font-size: 0.7rem; letter-spacing: 0.02em; }
+  .global-header { padding-left: 1.5%; padding-right: 1.5%; }
 }
-@media (min-width: 900px) and (max-width: 1599px) {
+@media (min-width: 1500px) and (max-width: 1599px) {
   .global-header { padding-left: 3%; padding-right: 3%; }
 }
 
