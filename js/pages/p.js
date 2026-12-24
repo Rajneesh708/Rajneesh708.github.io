@@ -925,7 +925,10 @@
     block.innerHTML = "";
 
     /* If user is a mentor, render mentor_profile (only if show_on_profile) */
-    const isMentor = roles.indexOf("mentor") !== -1;
+    /* mentorship.js saves roles as "Mentor" / "Coach" / "Mentee" / "Coachee". */
+    const isMentor = roles.some(function (r) {
+      return /^(mentor|coach)$/i.test(String(r || "").trim());
+    });
     const mp = m.mentor_profile || {};
 
     if (isMentor && mp.show_on_profile) {

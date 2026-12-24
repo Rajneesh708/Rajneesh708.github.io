@@ -1033,9 +1033,13 @@ function setupStep1Submit() {
         "Are you sure you want to continue with an empty education section?";
     }
 
+    /* "No" + no past education leaves the section without a tick, so
+       record the choice on the server (skipped_sections.education). The
+       dashboard lock then keeps Skills and later sections open on later
+       visits. "Yes" has saved its current-education fields, which tick. */
     MC.showConfirm(
       confirmMsg,
-      proceedToSkills,
+      () => proceedToSkills(pursuing === "no"),
       {
         confirmLabel: "Yes, Continue",
         cancelLabel:  "Go Back & Add Education"
@@ -1044,9 +1048,19 @@ function setupStep1Submit() {
   });
 
   /* Inner helper: actually navigate to Skills.
-     Phase A is now saved to Supabase before reaching here, so this is
-     pure navigation logic (no save needed). */
-  function proceedToSkills() {
+     Phase A is now saved to Supabase before reaching here. When
+     recordSkip is true (answered "No" and added no past education),
+     the skip is recorded on the server first. */
+  async function proceedToSkills(recordSkip) {
+    if (recordSkip) {
+      try {
+        await MC.markSectionSkipped("education");
+      } catch (err) {
+        console.error("Education skip save failed:", err);
+        showToast("Could not save to server. Please try again.", "error");
+        return;
+      }
+    }
     localStorage.setItem("education_completed", "yes");
     localStorage.setItem("profile_last_updated", new Date().toLocaleDateString("en-US"));
 
