@@ -754,7 +754,16 @@ async function handleSaveContinue() {
                       ($("isCurrent") && $("isCurrent").checked);
 
   if (!hasAnyInput) {
-    /* No certification entered — clean up and go directly to next section */
+    /* No certification entered — record the skip on the server (so the
+       dashboard lock keeps References and later sections open on later
+       visits), clean up and go directly to next section. */
+    try {
+      await MC.markSectionSkipped("certifications");
+    } catch (err) {
+      console.error("Certifications skip save failed:", err);
+      showToast("Could not save to server. Please try again.", "error");
+      return;
+    }
     sessionStorage.removeItem("cert_number");
     if (window.SaveNow) SaveNow.clearDraft();
     localStorage.setItem("certifications_completed", "yes");

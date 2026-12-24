@@ -807,7 +807,16 @@ function skipSection() {
                     || trim($("pfDesc").value)
                     || trim($("pfUrl").value);
 
-  const proceedSkip = () => {
+  const proceedSkip = async () => {
+    /* Record the skip on the server so the next section stays open
+       on later visits (the dashboard lock reads skipped_sections). */
+    try {
+      await MC.markSectionSkipped("portfolio");
+    } catch (err) {
+      console.error("[portfolio] skip save failed:", err);
+      showToast("Could not save to server. Please try again.", "error");
+      return;
+    }
     /* Don't save anything — clear any draft so it doesn't reappear */
     if (window.SaveNow) SaveNow.clearDraft();
 

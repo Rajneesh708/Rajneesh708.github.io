@@ -226,16 +226,36 @@ const TOTAL_SECTIONS = MAIN_KEYS.length + BONUS_SECTIONS.length; /* 18 */
    ============================================================ */
 async function loadProfileSnapshot() {
   try {
-    const row = await MC.loadProfileFields(["data", "photo_path", "cv_path"]);
+    const row = await MC.loadProfileFields(["data", "photo_path", "cv_path", "is_public", "slug"]);
     PROFILE_CACHE = {
       data:       (row && row.data)       || {},
       photo_path: (row && row.photo_path) || null,
-      cv_path:    (row && row.cv_path)    || null
+      cv_path:    (row && row.cv_path)    || null,
+      is_public:  (row && typeof row.is_public === "boolean") ? row.is_public : null,
+      slug:       (row && row.slug)       || null
     };
   } catch (err) {
     console.error("[submission_complete] failed to load profile:", err);
     /* Defensive empty cache — nothing accidentally ticks. */
     PROFILE_CACHE = { data: {}, photo_path: null, cv_path: null };
+  }
+}
+
+/* ============================================================
+   SHARE LINE — "It is online and shareable." is true only when the
+   profile is switched to Public (profiles.is_public) and has its link
+   (profiles.slug). New profiles start Private, so say so and point to
+   the dashboard switch instead of claiming it is already shareable.
+   ============================================================ */
+function renderShareLine() {
+  const el = document.getElementById("welcomeShareLine");
+  if (!el) return;
+  /* Unknown (profile could not be read) — leave the page text as it is. */
+  if (PROFILE_CACHE.is_public == null) return;
+  if (PROFILE_CACHE.is_public === true && PROFILE_CACHE.slug) {
+    el.textContent = "It is online and shareable.";
+  } else {
+    el.textContent = "It is private for now. Switch it on from your dashboard to share it.";
   }
 }
 
@@ -471,6 +491,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   /* Load profile snapshot first — predicates need it. */
   await loadProfileSnapshot();
 
+  renderShareLine();
   renderStrength();
   renderBonusGrid();
   setupReferralLink();

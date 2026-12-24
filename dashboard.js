@@ -274,6 +274,44 @@ function isCompleted(key) {
   }
 }
 
+/* ============================================================
+   LOCK PASS RULE — used ONLY by the sequential lock (not by ticks,
+   not by the progress bar, not by the public-link banner).
+
+   A section counts as "passed" for unlocking the next one when it is
+   complete, OR the candidate skipped it on purpose, OR their profile
+   category's route skips it:
+   - Skipped on purpose: the page saved profiles.data.skipped_sections
+     (Certifications "I have none", bonus-section Skip pills).
+   - Route skips: profile_category.js ROUTING sends students/freshers
+     past "About You" and "Experience", and interns past "About You".
+     Keep ROUTE_SKIPS in sync with that table.
+   ============================================================ */
+const ROUTE_SKIPS = {
+  student_0xp:    ["introduction_completed", "experience_completed"],
+  fresher:        ["introduction_completed", "experience_completed"],
+  student_intern: ["introduction_completed"]
+};
+
+function isSkippedOnPurpose(key) {
+  const skipped = PROFILE_CACHE.data?.skipped_sections;
+  if (!skipped || typeof skipped !== "object") return false;
+  const section = String(key).replace(/_completed$/, "");
+  return !!skipped[section];
+}
+
+function isRouteSkipped(key) {
+  const pc = PROFILE_CACHE.data?.profile_category;
+  if (!pc) return false;
+  const eff = (pc.user_type === "defense_family") ? (pc.defense_family_role || null) : (pc.user_type || null);
+  const list = eff ? ROUTE_SKIPS[eff] : null;
+  return !!(list && list.indexOf(key) !== -1);
+}
+
+function isPassedForLock(key) {
+  return isCompleted(key) || isSkippedOnPurpose(key) || isRouteSkipped(key);
+}
+
 /* Completion keys — must match data-completion-key in HTML, in order.
    Includes the 11 main steps PLUS the 7 bonus pages, so the progress
    bar reflects the full profile. */
@@ -344,7 +382,7 @@ function wireSidebar() {
       /* When lock is active: check if all previous sections are done */
       if (SEQUENTIAL_LOCK && index > 0) {
         const prevKey  = buttons[index - 1].getAttribute("data-completion-key");
-        const prevDone = isCompleted(prevKey);
+        const prevDone = isPassedForLock(prevKey);
 
         if (!prevDone) {
           /* Silently ignore — button is visually locked via .locked class */
@@ -380,7 +418,7 @@ function refreshLockState() {
       return;
     }
     const prevKey  = buttons[index - 1].getAttribute("data-completion-key");
-    const prevDone = isCompleted(prevKey);
+    const prevDone = isPassedForLock(prevKey);
     btn.classList.toggle("locked", !prevDone);
   });
 }

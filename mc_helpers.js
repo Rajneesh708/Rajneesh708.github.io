@@ -366,6 +366,29 @@ MC.saveSection = async function (sectionKey, sectionData) {
   return data;
 };
 
+/* ── MC.markSectionSkipped(sectionKey) ──
+   Records on the SERVER that the candidate chose to skip a section
+   (e.g. "I have no certifications", or a bonus section's Skip pill).
+   Stored in profiles.data.skipped_sections as { <sectionKey>: <ISO time> }.
+   The dashboard's sequential lock reads this so the NEXT section stays
+   open on later visits. It does not tick the skipped section and does
+   not change the progress bar. Saving real data later is unaffected. */
+MC.markSectionSkipped = async function (sectionKey) {
+  if (sectionKey == null || typeof sectionKey !== "string" || !sectionKey.trim()) {
+    throw new Error("MC.markSectionSkipped: sectionKey is required");
+  }
+  let current = null;
+  try {
+    current = await MC.loadSection("skipped_sections");
+  } catch (e) {
+    current = null;
+  }
+  const merged = (current && typeof current === "object" && !Array.isArray(current))
+    ? Object.assign({}, current) : {};
+  merged[sectionKey] = new Date().toISOString();
+  return await MC.saveSection("skipped_sections", merged);
+};
+
 MC.loadSection = async function (sectionKey) {
   if (typeof window.MC_SB === "undefined" || !window.MC_SB.getClient) {
     throw new Error("MC.loadSection: mc_supabase.js not loaded");

@@ -1047,23 +1047,91 @@ function showConfirm(message, yesLabel) {
 
 const saveLaterBtn = document.getElementById("saveLaterBtn");
 
-if (saveLaterBtn) {
-  saveLaterBtn.addEventListener("click", () => {
-    /* Save what's been added so far. Photo lives in localStorage when uploaded;
-       CV links live in cvRows (in-memory). The user just needs to have either. */
-    const photoSaved = localStorage.getItem("profile_photo");
-    const { rows: linksProvided } = collectCvLinks();
+/* ── Shared helper: convert a base64 data URL to a Blob ── */
+function dataUrlToBlob(dataUrl) {
+  const parts = dataUrl.split(",");
+  if (parts.length !== 2) throw new Error("Invalid data URL");
+  const meta  = parts[0];
+  const b64   = parts[1];
+  const mimeMatch = meta.match(/data:([^;]+);base64/);
+  const mime  = mimeMatch ? mimeMatch[1] : "application/octet-stream";
+  const bin   = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new Blob([bytes], { type: mime });
+}
 
-    if (!photoSaved && linksProvided.length === 0) {
+/* ── Shared helper: upload the photo to Storage and save photo_path on
+   the profiles row. Used by BOTH Save & Come Back Later and Save &
+   Continue, so a photo saved for later is on the server, not only in
+   this browser (sign-in clears the browser copy). Returns the path. ── */
+async function uploadPhotoToServer(photoDataUrl) {
+  const sb          = MC_SB.getClient();
+  const candidateId = await MC_SB.getCandidateId();
+  const photoBlob   = dataUrlToBlob(photoDataUrl);
+  const photoExt    = (photoBlob.type === "image/png")  ? "png"
+                    : (photoBlob.type === "image/webp") ? "webp"
+                    : "jpg";
+  const photoPath   = `${candidateId}/photo.${photoExt}`;
+  const { error } = await sb.storage
+    .from("photos")
+    .upload(photoPath, photoBlob, { upsert: true, contentType: photoBlob.type });
+  if (error) throw new Error("Photo upload: " + error.message);
+  /* Save photo_path direct column. The legacy cv_path / cv_uploaded_at /
+     upload_meta fields are intentionally NOT written here. */
+  await MC.saveProfileFields({ photo_path : photoPath });
+  return photoPath;
+}
+
+/* ── Read every CV row exactly as typed (complete or not), for the
+   "save for later" draft. All-empty rows are left out. ── */
+function collectCvDraftRows() {
+  const out = [];
+  cvRows.forEach(r => {
+    const row = {
+      domain       : (r.domainSel.value || "").trim(),
+      domain_other : (r.otherInput.value || "").trim(),
+      sub_domain   : (r.subDomainInput.value || "").trim(),
+      url          : (r.urlInput.value || "").trim()
+    };
+    if (row.domain || row.domain_other || row.sub_domain || row.url) out.push(row);
+  });
+  return out;
+}
+
+if (saveLaterBtn) {
+  saveLaterBtn.addEventListener("click", async () => {
+    /* Save what's been added so far TO THE SERVER:
+       - photo  → Storage + profiles.photo_path
+       - CV rows (complete or not) → profiles.data.cv_links_draft
+       The section is still only marked complete by Save & Continue
+       (which validates the links and asks the two sharing questions),
+       because the dashboard tick reads profiles.data.cv_links only. */
+    const photoSaved = localStorage.getItem("profile_photo");
+    const draftRows  = collectCvDraftRows();
+
+    if (!photoSaved && draftRows.length === 0) {
       showPopup("You haven't added anything yet. Upload your photo or add at least one CV link before saving.");
       return;
     }
+
+    setLoading(saveLaterBtn, true);
+    try {
+      if (photoSaved) await uploadPhotoToServer(photoSaved);
+      await MC.saveSection("cv_links_draft", draftRows);
+    } catch (err) {
+      console.error("[photo_cv] save for later failed:", err);
+      showPopup("Could not save to server. Please try again.\n\n" + (err.message || err));
+      setLoading(saveLaterBtn, false);
+      return;
+    }
+    setLoading(saveLaterBtn, false);
 
     localStorage.setItem(
       "profile_last_updated",
       new Date().toLocaleDateString("en-US")
     );
-    /* Mark partial — not complete, but saves the photo if uploaded */
+    /* Mark partial — not complete */
     localStorage.setItem("photo_cv_partial", "yes");
 
     /* Show confirmation inline */
@@ -1174,53 +1242,19 @@ saveBtn.addEventListener("click", async () => {
 
   setLoading(saveBtn, true);
 
-  /* ── Helper: convert a base64 data URL to a Blob ──
-     Used for the photo. Photo storage upload still required. */
-  function dataUrlToBlob(dataUrl) {
-    const parts = dataUrl.split(",");
-    if (parts.length !== 2) throw new Error("Invalid data URL");
-    const meta  = parts[0];
-    const b64   = parts[1];
-    const mimeMatch = meta.match(/data:([^;]+);base64/);
-    const mime  = mimeMatch ? mimeMatch[1] : "application/octet-stream";
-    const bin   = atob(b64);
-    const bytes = new Uint8Array(bin.length);
-    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    return new Blob([bytes], { type: mime });
-  }
-
-  /* ── Upload photo to Storage; save photo_path to profiles row;
+  /* ── Upload photo to Storage + save photo_path (shared helper);
        save cv_links array to profiles.data.cv_links JSONB. ── */
   try {
-    const sb          = MC_SB.getClient();
-    const candidateId = await MC_SB.getCandidateId();
-
-    /* Photo upload */
-    const photoBlob = dataUrlToBlob(photoSaved);
-    const photoExt  = (photoBlob.type === "image/png")  ? "png"
-                    : (photoBlob.type === "image/webp") ? "webp"
-                    : "jpg";
-    const photoPath = `${candidateId}/photo.${photoExt}`;
-    {
-      const { error } = await sb.storage
-        .from("photos")
-        .upload(photoPath, photoBlob, { upsert: true, contentType: photoBlob.type });
-      if (error) throw new Error("Photo upload: " + error.message);
-    }
-
-    /* Save photo_path direct column. The legacy cv_path / cv_uploaded_at /
-       upload_meta fields are intentionally NOT written here — they belonged
-       to the old file-upload model and are now unused. We don't clear them
-       either (leaving stale values for users who already had them is harmless;
-       the public profile and admin pages will read cv_links instead). */
-    await MC.saveProfileFields({
-      photo_path : photoPath
-    });
+    await uploadPhotoToServer(photoSaved);
 
     /* Save the CV links array to profiles.data.cv_links JSONB section.
        Each entry: { domain, domain_other, sub_domain, url, provider }.
        Storage cost: ~150 bytes per CV × 6 CVs = ~1 KB per user. Trivial. */
     await MC.saveSection("cv_links", cvLinks);
+
+    /* The links are now saved for real, so clear any "save for later"
+       draft — otherwise an old draft would be shown next time. */
+    await MC.saveSection("cv_links_draft", []);
 
   } catch (err) {
     console.error("[photo_cv] save failed:", err);
@@ -1293,6 +1327,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     savedLinks = await MC.loadSection("cv_links");
   } catch (err) {
     console.warn("[photo_cv] loadSection cv_links failed:", err);
+  }
+  /* A non-empty "save for later" draft is always newer than cv_links
+     (Save & Continue clears the draft), so show the draft when present. */
+  try {
+    const draft = await MC.loadSection("cv_links_draft");
+    if (Array.isArray(draft) && draft.length > 0) savedLinks = draft;
+  } catch (err) {
+    console.warn("[photo_cv] loadSection cv_links_draft failed:", err);
   }
 
   if (Array.isArray(savedLinks) && savedLinks.length > 0) {

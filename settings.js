@@ -437,16 +437,26 @@
     const confPw = $("stConfirmPassword").value;
     hideMsg("stPasswordMsg");
 
+    /* Same password rule as sign-up (register.js) and reset (login.js):
+       8+ characters, 1 capital, 1 number, 1 special character. */
     if (!newPw || newPw.length < 8) {
-      showMsg("stPasswordMsg", "Password must be at least 8 characters.", "err");
+      showMsg("stPasswordMsg", "Password must be at least 8 characters long.", "err");
+      return;
+    }
+    if (!/[A-Z]/.test(newPw)) {
+      showMsg("stPasswordMsg", "Password must contain at least one capital letter (A-Z).", "err");
+      return;
+    }
+    if (!/[0-9]/.test(newPw)) {
+      showMsg("stPasswordMsg", "Password must contain at least one number (0-9).", "err");
+      return;
+    }
+    if (!/[^A-Za-z0-9]/.test(newPw)) {
+      showMsg("stPasswordMsg", "Password must contain at least one special character (e.g. !@#$%).", "err");
       return;
     }
     if (newPw !== confPw) {
       showMsg("stPasswordMsg", "The two passwords don't match.", "err");
-      return;
-    }
-    if (!/[a-zA-Z]/.test(newPw) || !/[0-9]/.test(newPw)) {
-      showMsg("stPasswordMsg", "Use a mix of letters and numbers for safety.", "err");
       return;
     }
 
@@ -589,6 +599,47 @@
     $("stDeleteConfirm").disabled = v !== "DELETE";
   }
 
+  /* ── Storage clean-up for account deletion ──
+     Lists every file under "<user id>/" in each bucket the portal has
+     used (photos today; cvs and portfolios from earlier versions) and
+     removes them. Storage policies allow a signed-in user to list and
+     delete only files inside their own "<user id>/" folder. */
+  const MY_FILE_BUCKETS = ["photos", "cvs", "portfolios"];
+
+  async function listMyFiles(bucket, prefix) {
+    const out = [];
+    let offset = 0;
+    const PAGE = 1000;
+    for (;;) {
+      const { data, error } = await SB.storage.from(bucket).list(prefix, { limit: PAGE, offset: offset });
+      if (error) throw new Error("Could not list files in " + bucket + ": " + error.message);
+      const items = data || [];
+      for (const item of items) {
+        const path = prefix + "/" + item.name;
+        if (item.id == null) {
+          /* A sub-folder: look inside it too. */
+          const inner = await listMyFiles(bucket, path);
+          inner.forEach(p => out.push(p));
+        } else {
+          out.push(path);
+        }
+      }
+      if (items.length < PAGE) break;
+      offset += PAGE;
+    }
+    return out;
+  }
+
+  async function removeMyStorageFiles(uid) {
+    if (!uid) throw new Error("No signed-in user");
+    for (const bucket of MY_FILE_BUCKETS) {
+      const paths = await listMyFiles(bucket, uid);
+      if (paths.length === 0) continue;
+      const { error } = await SB.storage.from(bucket).remove(paths);
+      if (error) throw new Error("Could not remove files in " + bucket + ": " + error.message);
+    }
+  }
+
   async function onDeleteConfirm() {
     const btn = $("stDeleteConfirm");
     const cancelBtn = $("stDeleteCancel");
@@ -603,6 +654,13 @@
     cancelBtn.disabled = true;
 
     try {
+      /* Remove the photo / CV / portfolio files FIRST, through the
+         Storage API. Supabase blocks deleting storage files from SQL,
+         so delete_my_account cannot remove them itself (its attempt
+         fails silently). If this step fails, we stop before deleting
+         the account, so the person can try again and no file is left
+         behind without an owner. */
+      await removeMyStorageFiles(CURRENT_USER.id);
       const { error } = await SB.rpc("delete_my_account");
       if (error) throw error;
     } catch (err) {

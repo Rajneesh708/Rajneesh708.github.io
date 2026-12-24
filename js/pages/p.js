@@ -1039,17 +1039,31 @@
       return;
     }
 
+    /* Private or archived: get_public_profile now checks this on the
+       server and returns only { private: true } — show the private state. */
+    if (data.private === true) {
+      hide("ppLoading");
+      show("ppPrivate");
+      return;
+    }
+
     if (data.publishable === false) {
       hide("ppLoading");
       setText("ppPendingMsg",
         (data.name || "This member") + " is still completing their profile. Check back soon.");
       if (data.missing && typeof data.missing === "object") {
         const m = data.missing;
+        /* One row per rule that get_public_profile checks. The
+           function returns false for a rule this category does not
+           need (e.g. About You for students), so it shows as done. */
         const map = {
-          pcPhoto:    m.photo,
-          pcCategory: m.profile_category,
-          pcIntro:    m.introduction,
-          pcExpOrEdu: m.experience_or_education
+          pcGoals:      m.goals,
+          pcPhoto:      m.photo,
+          pcCv:         m.cv,
+          pcCategory:   m.profile_category,
+          pcIntro:      m.introduction,
+          pcExperience: m.experience,
+          pcEducation:  m.education
         };
         Object.keys(map).forEach(function (id) {
           const el = document.getElementById(id);

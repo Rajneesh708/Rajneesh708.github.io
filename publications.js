@@ -744,7 +744,16 @@ function skipSection() {
                     || trim($("pubUrl").value)
                     || trim($("pubDesc").value);
 
-  const proceedSkip = () => {
+  const proceedSkip = async () => {
+    /* Record the skip on the server so the next section stays open
+       on later visits (the dashboard lock reads skipped_sections). */
+    try {
+      await MC.markSectionSkipped("publications");
+    } catch (err) {
+      console.error("[publications] skip save failed:", err);
+      showToast("Could not save to server. Please try again.", "error");
+      return;
+    }
     if (window.SaveNow) SaveNow.clearDraft();
 
     MC.safeSet("publications_completed", "skipped");

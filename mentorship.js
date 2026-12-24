@@ -468,7 +468,16 @@ function skipSection() {
                 || !!trim($("menteeGoal").value)
                 || !!trim($("menteeIdealMentor").value);
 
-  const proceedSkip = () => {
+  const proceedSkip = async () => {
+    /* Record the skip on the server so the next section stays open
+       on later visits (the dashboard lock reads skipped_sections). */
+    try {
+      await MC.markSectionSkipped("mentorship");
+    } catch (err) {
+      console.error("[mentorship] skip save failed:", err);
+      showToast("Could not save to server. Please try again.", "error");
+      return;
+    }
     /* Don't save anything — clear any draft so it doesn't reappear */
     if (window.SaveNow) SaveNow.clearDraft();
 

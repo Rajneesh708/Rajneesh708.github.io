@@ -682,7 +682,16 @@ function skipSection() {
      can gate it. This is the FINAL navigation in the build flow —
      posts {type:"submitted"} which the parent dashboard listens for
      to load submission_complete.html. */
-  const proceedSkip = () => {
+  const proceedSkip = async () => {
+    /* Record the skip on the server so the next section stays open
+       on later visits (the dashboard lock reads skipped_sections). */
+    try {
+      await MC.markSectionSkipped("volunteering");
+    } catch (err) {
+      console.error("[volunteering] skip save failed:", err);
+      showToast("Could not save to server. Please try again.", "error");
+      return;
+    }
     if (window.SaveNow) SaveNow.clearDraft();
 
     MC.safeSet("volunteering_completed", "skipped");
