@@ -242,19 +242,17 @@ async function loadProfileSnapshot() {
 }
 
 /* ============================================================
-   SHARE LINE — "It is online and shareable." is true only when the
-   profile is switched to Public (profiles.is_public) and has its link
-   (profiles.slug). New profiles start Private, so say so and point to
-   the dashboard switch instead of claiming it is already shareable.
+   SHARE LINE — "It is online and shareable." is not true while the
+   profile is switched to Private (profiles.is_public = false, the
+   default for new profiles). In that case say so and point to the
+   dashboard switch. Otherwise the page text stays as written.
    ============================================================ */
 function renderShareLine() {
   const el = document.getElementById("welcomeShareLine");
   if (!el) return;
   /* Unknown (profile could not be read) — leave the page text as it is. */
   if (PROFILE_CACHE.is_public == null) return;
-  if (PROFILE_CACHE.is_public === true && PROFILE_CACHE.slug) {
-    el.textContent = "It is online and shareable.";
-  } else {
+  if (PROFILE_CACHE.is_public === false) {
     el.textContent = "It is private for now. Switch it on from your dashboard to share it.";
   }
 }
