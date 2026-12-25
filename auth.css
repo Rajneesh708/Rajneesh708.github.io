@@ -361,7 +361,10 @@
 .auth-card .auth-success h2.auth-success__heading {
   font-size: 1.1rem;
   font-weight: 600;
-  color: #f9fafb;
+  /* No colour here: register.html and login.html (the only pages using
+     this file) are both light pages and set the heading colour themselves
+     (body.auth-refresh .auth-success__heading). The old dark-theme
+     #f9fafb made the heading near-white on cream. */
   margin: 0 auto 12px;
   max-width: 320px;
   line-height: 1.35;
@@ -370,7 +373,7 @@
 
 .auth-success__msg {
   font-size: 0.9rem;
-  color: #d1d5db;
+  /* Colour set by each page's light theme (body.auth-refresh .auth-success__msg). */
   line-height: 1.6;
   margin: 0;
 }
