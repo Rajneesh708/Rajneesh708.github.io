@@ -541,6 +541,11 @@ loginForm.addEventListener("submit", async (e) => {
 
   if (error) {
     setLoading(loginBtn, false, "Sign In");
+    /* setLoading(false) always re-enables the button, but resetCaptcha()
+       above has just cleared the token and started a fresh security
+       check. Let the button follow the check: grey until the new token
+       arrives (onCaptchaSuccess turns it back on). */
+    refreshSubmitState();
     if (error.message.toLowerCase().includes("invalid")) {
       showError("Incorrect email or password. Please try again.");
     } else if (error.message.toLowerCase().includes("confirm")) {
