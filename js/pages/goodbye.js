@@ -58,7 +58,7 @@
     // Open user's mail client with pre-filled message to MECULS
     const subject = encodeURIComponent("Goodbye feedback");
     const body    = encodeURIComponent(value + "\n\n(Sent from MECULS goodbye page.)");
-    const mailto  = "mailto:hello@meculs.com?subject=" + subject + "&body=" + body;
+    const mailto  = "mailto:connect@meculs.com?subject=" + subject + "&body=" + body;
 
     // Try opening mail client. We can't detect success reliably, so we
     // optimistically thank the user and redirect after a moment.
