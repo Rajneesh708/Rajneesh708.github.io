@@ -34,11 +34,7 @@
       if (paymentIdHint) body += "Payment ID: " + paymentIdHint + "\n";
       body += "\nPlease send me a fresh link to book.\n\nThanks.";
 
-      cta.textContent = "Email Rajneesh";
-      cta.href = "mailto:connect@meculs.com"
-               + "?subject=" + encodeURIComponent(subject)
-               + "&body="    + encodeURIComponent(body);
-      cta.style.display = "inline-flex";
+    /* Temporary: email button switched off. */
     }
 
     /* Read the token from URL params. */
@@ -57,7 +53,7 @@
       showError(
         "Booking system is not configured",
         "The booking link could not be opened due to a configuration issue. " +
-        "Please email Rajneesh and we will send a fresh link.",
+        "Please keep your payment ID. Email is temporarily unavailable.",
         paymentIdHint
       );
       return;
@@ -90,8 +86,7 @@
         customerMessage =
           "Your booking link has expired. This usually happens if " +
           "more than 30 minutes have passed since you paid. Your " +
-          "payment is fine — please email Rajneesh with your " +
-          "payment ID and we will send you a fresh booking link.";
+          "payment is fine. Please keep your payment ID. Email is temporarily unavailable.";
       } else if (reason === "bad_signature" || reason === "bad_format" || reason === "bad_payload") {
         customerMessage =
           "We could not verify your booking link. Please email " +
@@ -99,8 +94,7 @@
           "fresh, working link.";
       } else if (reason === "no_token") {
         customerMessage =
-          "No booking link was provided. Please email Rajneesh " +
-          "with your payment ID and we will send you the right link.";
+          "No booking link was provided. Please keep your payment ID. Email is temporarily unavailable.";
       } else {
         customerMessage =
           "Something went wrong opening your booking. Please email " +
@@ -113,8 +107,7 @@
       showError(
         "Could not reach our server",
         "Your payment is fine, but we could not open the booking page. " +
-        "Please email Rajneesh with your payment ID and we will send " +
-        "you a fresh link.",
+        "Please keep your payment ID. Email is temporarily unavailable.",
         paymentIdHint
       );
     });

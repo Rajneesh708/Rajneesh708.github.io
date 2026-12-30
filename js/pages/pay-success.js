@@ -71,17 +71,13 @@
     productNameEl.textContent = "Your MECULS order";
     nextTextEl.textContent =
       "Your payment was received but we couldn't identify the product. " +
-      "Please email Rajneesh with your payment ID (shown above) and the right link will follow within 24 hours.";
+      "Please keep your payment ID (shown above). Email is temporarily unavailable.";
     const subject = "Help with my MECULS payment";
     const body = "Hi Rajneesh,\n\nI've just paid via Razorpay but the next step didn't load.\n"
                + (paymentId ? ("Payment ID: " + paymentId + "\n") : "")
                + (orderId   ? ("Order ID: "   + orderId   + "\n") : "")
                + "\nPlease send me the right next link.\n\nThanks.";
-    ctaEl.textContent   = "Email Rajneesh";
-    ctaEl.href          = "mailto:connect@meculs.com"
-                        + "?subject=" + encodeURIComponent(subject)
-                        + "&body="    + encodeURIComponent(body);
-    ctaEl.style.display = "inline-block";
+    /* Temporary: email button switched off. */
   } else {
     // Scenario 3: no product, no payment → page was reached directly (no real
     // Razorpay redirect). Send the visitor to the homepage. No misleading

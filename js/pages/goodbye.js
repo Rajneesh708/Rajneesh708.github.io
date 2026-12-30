@@ -55,16 +55,9 @@
     skipBtn.disabled = true;
     txt.disabled = true;
 
-    // Open user's mail client with pre-filled message to MECULS
-    const subject = encodeURIComponent("Goodbye feedback");
-    const body    = encodeURIComponent(value + "\n\n(Sent from MECULS goodbye page.)");
-    const mailto  = "mailto:connect@meculs.com?subject=" + subject + "&body=" + body;
+    // Temporary: feedback email is switched off.
 
-    // Try opening mail client. We can't detect success reliably, so we
-    // optimistically thank the user and redirect after a moment.
-    window.location.href = mailto;
-
-    showMsg("Thank you. Your mail app should open shortly.", true);
+    showMsg("Thank you.", true);
 
     setTimeout(() => {
       if (!redirected) {

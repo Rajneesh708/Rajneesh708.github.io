@@ -105,7 +105,7 @@
     } catch (verifyErr) {
       console.error("Turnstile verification failed:", verifyErr);
       errorEl.textContent = "Security check failed. Please refresh the page and try again, " +
-                            "or email connect@meculs.com with your CV link directly.";
+                            "or try again later.";
       errorEl.classList.add("is-visible");
       submitBtn.disabled = false;
       submitBtn.textContent = "Submit my CV →";
@@ -151,7 +151,7 @@
       window.location.href = "cv-upgrade-ready.html";
     } catch (err) {
       console.error("Submission failed:", err);
-      errorEl.textContent = "Something went wrong. Please email connect@meculs.com with your CV link directly.";
+      errorEl.textContent = "Something went wrong. Please try again later.";
       errorEl.classList.add("is-visible");
       submitBtn.disabled = false;
       submitBtn.textContent = "Submit my CV →";

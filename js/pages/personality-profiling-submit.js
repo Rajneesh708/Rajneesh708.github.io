@@ -112,7 +112,7 @@
     } catch (verifyErr) {
       console.error("Turnstile verification failed:", verifyErr);
       errorEl.textContent = "Security check failed. Please refresh and try again, " +
-                            "or email connect@meculs.com with the details directly.";
+                            "or try again later.";
       errorEl.classList.add("is-visible");
       submitBtn.disabled = false;
       submitBtn.textContent = "Submit profile details →";
@@ -158,7 +158,7 @@
       showSuccess();
     } catch (err) {
       console.error("Submission failed:", err);
-      errorEl.textContent = "Something went wrong. Please email connect@meculs.com with the details directly.";
+      errorEl.textContent = "Something went wrong. Please try again later.";
       errorEl.classList.add("is-visible");
       submitBtn.disabled = false;
       submitBtn.textContent = "Submit profile details →";
