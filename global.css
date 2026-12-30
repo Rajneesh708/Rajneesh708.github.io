@@ -626,7 +626,7 @@ body {
 .gf-legal a:hover { color: var(--g-gold); }
 
 .gf-social { display: flex; gap: 0.5rem; margin-top: 1rem; }
-.gf-social a {
+.gf-social a, .gf-social .fs-off {
   width: 32px; height: 32px;
   display: flex; align-items: center; justify-content: center;
   border: 1px solid var(--g-rule);
@@ -1131,7 +1131,7 @@ a.mc-enq-btn--lg {
 .gf-tagline { font-size: 0.82rem; line-height: 1.55; max-width: 18rem; }
 .gf-contact a, .gf-contact span { font-size: 0.84rem; }
 .gf-social { margin-top: 0.8rem; }
-.gf-social a { width: 30px; height: 30px; }
+.gf-social a, .gf-social .fs-off { width: 30px; height: 30px; }
 .gf-col-title { font-size: 0.72rem; letter-spacing: 0.16em; margin-bottom: 1rem; }
 .gf-sub-title { font-size: 0.66rem; margin-bottom: 0.7rem; color: #c9d3e6; }
 .gf-links { gap: 0.5rem 1.6rem; grid-template-rows: none; grid-auto-flow: row; }
